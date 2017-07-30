@@ -1,3 +1,7 @@
+UFII Lat Lon: 29.648248,-82.344031
+Marson Lat Lon: 29.648152,-82.344105
+Reitz Union Lat Lon: 29.646455,-82.347572
+
 ## Suggested edits
 
 ### To index.html
