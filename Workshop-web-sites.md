@@ -6,7 +6,7 @@ Reitz Union Lat Lon: 29.646455,-82.347572
 
 ### To index.html
 
-Add a Registration section above the `<!-- Introduction`. Example:
+Add a Registration section above the `<h2 id="general">General Information</h2>`. Example:
 
     <h2>Registration</h2>
     
@@ -17,9 +17,19 @@ Add a Registration section above the `<!-- Introduction`. Example:
       Please register in UF's conference system here:
     </p>
     
-    <p>
+    <p><strong>
       We expect to open registration for this workshop on Wednesday, 8/2/2017.
       <!-- <a href="">Register Now</a> -->
       <!-- Registration is now full -->
-    </p>
+    </strong></p>
 
+### Replace `/_includes/<workshop type>/who.html` with:
+
+    <p id="who">
+      <strong>Who:</strong>
+      The course is open to all members of the UF community: students, staff, and faculty.
+      <strong>
+        You don't need to have any previous knowledge of the tools
+        that will be presented at the workshop.
+      </strong>
+    </p>
