@@ -29,6 +29,7 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
 ### Replace `/_includes/<workshop type>/intro.html` with:
 
 (This may need re-crafting for DC and if Marston is providing space.)
+
     <p>
       The UF Carpentries Club is offering a two day Software Carpentry workshop to help the
       UF community get started learning Python and common software development tools such
