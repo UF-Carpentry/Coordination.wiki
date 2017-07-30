@@ -16,7 +16,8 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
       Space is limited to 24 participants for this workshop
       and registration is required. A fee of $46.00 will 
       be charged and lunch will be provided both days. 
-      Please register in UF's conference system here:
+      Please plan on attending the entire time for both days.
+      You can register in UF's conference system here:
     </p>
     
     <p><strong>
@@ -25,8 +26,35 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
       <!-- Registration is now full -->
     </strong></p>
 
-### Add paragraph to top of `/_includes/<workshop type>/intro.html`:
+### Replace `/_includes/<workshop type>/intro.html` with:
 
+(This may need re-crafting for DC and if Marston is providing space.)
+<p>
+    The UF Carpentries Club is offering a two day Software Carpentry workshop to help the
+    UF community get started learning Python and common software development tools such
+    as the Unix shell, SQL, and Git. Need to learn some programming for a class? Have data
+    you're scared to work with in Excel? Want to collaborate effectivly with your peers?
+    We were there once too. Come start learning with us.
+  </p>
+  <p>
+    Our instructors are trained by the Carpentries in evidence-based pedagogy and our 
+    materials have been developed collaboratively over years by dozens of contributors.
+    The <a href="https://informatics.institute.ufl.edu/">University of Florida Informatics Institute</a>
+    has generously volunteered space and resources for this workshop in order to
+    advance the skillset of the UF community. The organizers, instructors, and helpers 
+    are volunteering their time to help UF, and you!
+  </p>
+  <p>
+    The international <a href="{{site.swc_site}}">Software Carpentry</a> organization
+    aims to help researchers get their work done
+    in less time and with less pain
+    by teaching them basic research computing skills.
+    This hands-on workshop will cover basic concepts and tools,
+    including program design, version control, data management,
+    and task automation.
+    Participants will be encouraged to help one another
+    and to apply what they have learned to their own research problems.
+  </p>
 
 
 ### Replace `/_includes/<workshop type>/who.html` with:
