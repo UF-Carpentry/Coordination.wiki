@@ -26,7 +26,9 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
       <!-- Registration is now full -->
     </strong></p>
 
-### Replace `/_includes/<workshop type>/intro.html` with:
+### Software Carpentry template
+
+#### Replace `/_includes/<workshop type>/intro.html` with:
 
 (This may need re-crafting for DC and if Marston is providing space.)
 
@@ -57,7 +59,7 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
       and to apply what they have learned to their own research problems.
     </p>
 
-### Replace `/_includes/<workshop type>/who.html` with:
+#### Replace `/_includes/<workshop type>/who.html` with:
 
     <p id="who">
       <strong>Who:</strong>
