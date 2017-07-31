@@ -72,7 +72,7 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
 
 ### Data Carpentry template
 
-#### Append to top of `<!-- INTRODUCTION`:
+#### Replace the first paragraph of `<!-- INTRODUCTION`:
 
     <p>
       The UF Carpentries Club is offering a two day Data Carpentry workshop to help the
@@ -99,4 +99,15 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
       research. Our initial target audience is learners who have little to no prior computational 
       experience. We create a friendly environment for learning to empower researchers and enable 
       data driven discovery.
+    </p>
+
+#### Replace `<p>Who:` with:
+
+    <p id="who">
+      <strong>Who:</strong>
+      The course is open to all members of the UF community: students, staff, and faculty.
+      <strong>
+        You don't need to have any previous knowledge of the tools
+        that will be presented at the workshop.
+      </strong>
     </p>
