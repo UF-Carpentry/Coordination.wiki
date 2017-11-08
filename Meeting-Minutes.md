@@ -8,6 +8,7 @@ Initial board
 * Matthew Collins
 * Hao Ye
 * Erica Christensen
+* Christina Riemer
 
 Outreach
 
