@@ -7,6 +7,7 @@ Initial board
 * Brian Stucky
 * Matthew Collins
 * Hao Ye
+* Erica Christensen
 
 Outreach
 
