@@ -6,6 +6,7 @@ Initial board
 * Miao Sun
 * Brian Stucky
 * Matthew Collins
+* Hao Ye
 
 Outreach
 
