@@ -1,4 +1,4 @@
-[First board meeting]()
+[2017-11-16 - First board meeting](Board-2017-11-16)
 
 Initial board
 
