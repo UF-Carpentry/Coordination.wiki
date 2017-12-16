@@ -6,7 +6,7 @@ _January 22 - 23_: Software Carpentry workshop
 
 _February_: Carpentry instructor training
 
-_March 20 - 21: Data Carpentry workshop
+_March 20 - 21_: Data Carpentry workshop
 
 
 ## Events for 2017
