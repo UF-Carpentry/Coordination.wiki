@@ -1,3 +1,10 @@
 The UF Carpentries Club is a group of independent members of the UF community dedicated to providing structured pathways for our colleagues to learn informatics skills outside of the traditional university curriculum.
 
-You can find information about the Club and our our work on this wiki.
+Our main activity is teaching [Software](https://software-carpentry.org/) and [Data Carpentry](http://www.datacarpentry.org/) workshops. You can find information about the Club and our our work on this wiki. A good place to start is [our charter](Club-Charter).
+
+Club activities are supported by:
+
+* [White Lab](http://whitelab.weecology.org/)
+* [UF Informatics Institute](https://informatics.institute.ufl.edu/)
+* [UF Biodiversity Institute](https://biodiversity.institute.ufl.edu/)
+* [UF Libraries](http://cms.uflib.ufl.edu/)
