@@ -7,4 +7,4 @@
 [Meeting Minutes](Meeting-Minutes)
 
 Operations
-*[Creating Workshop Sites](Workshop-web-sites)
+* [Creating Workshop Sites](Workshop-web-sites)
