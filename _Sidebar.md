@@ -2,4 +2,6 @@
 
 ***
 
+[Club Charter](Club-Charter)
 [Meeting Minutes](Meeting-Minutes)
+[Creating Workshop Sites](Workshop-web-sites)
