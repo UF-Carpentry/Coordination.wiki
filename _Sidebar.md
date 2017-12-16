@@ -2,6 +2,8 @@
 
 ***
 
+**[Upcoming Events](Upcoming)**
+
 [Board Members](Board-Members)
 
 [Club Charter](Club-Charter)
