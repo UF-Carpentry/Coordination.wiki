@@ -12,6 +12,7 @@ Our volunteer inaugural board has concluded its activities. A regular board will
 * Hao Ye
 * François Michonneau
 * Brian Stucky
+* Simona Picardi
 * Matthew Collins
 
 
