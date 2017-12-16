@@ -1,4 +1,4 @@
-[Wiki Home](/)
+[Wiki Home](https://github.com/UF-Carpentry/Coordination/wiki)
 
 ***
 
