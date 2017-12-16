@@ -6,3 +6,12 @@ Our volunteer inaugural board has concluded its activities. A regular board will
 
 ### Fall 2018 Inaugural Board
 
+* Erica Christensen
+* Miao Sun
+* Kristina Riemer
+* Hao Ye
+* François Michonneau
+* Brian Stucky
+* Matthew Collins
+
+
