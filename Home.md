@@ -2,6 +2,8 @@ The UF Carpentries Club is a group of independent members of the UF community de
 
 Our main activity is teaching [Software](https://software-carpentry.org/) and [Data Carpentry](http://www.datacarpentry.org/) workshops. You can find information about the Club and our our work on this wiki. A good place to start is [our charter](Club-Charter).
 
+See our [upcoming events](Upcoming).
+
 Club activities are supported by:
 
 * [White Lab](http://whitelab.weecology.org/)
