@@ -2,6 +2,8 @@
 
 ***
 
+[Board Members](Board-Members)
+
 [Club Charter](Club-Charter)
 
 [Meeting Minutes](Meeting-Minutes)
