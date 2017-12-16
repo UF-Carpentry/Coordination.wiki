@@ -1,8 +1,8 @@
 **[Wiki Home](https://github.com/UF-Carpentry/Coordination/wiki)**
 
-***
-
 **[Upcoming Events](Upcoming)**
+
+***
 
 [Board Members](Board-Members)
 
