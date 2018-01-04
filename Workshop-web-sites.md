@@ -1,3 +1,9 @@
+## Template repositories
+
+https://github.com/swcarpentry/workshop-template
+
+https://github.com/datacarpentry/workshop-template
+
 The default SwC and DC workshop web site templates have no context for the UF community. Below are some edits to add more information to them so people who visit the page can understand what this is, why it's being done, and who it doing it without needing to be explained separately. The makes the text on the page a whole advertisement that can be copy and pasted into emails or other directed announcements directly.
 
 UFII Lat Lon: 29.648248,-82.344031  
