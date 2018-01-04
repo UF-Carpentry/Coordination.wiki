@@ -35,9 +35,9 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
 
 ### Software Carpentry template
 
-#### Edit `/_includes/<workshop type>/schedule.html`:
+#### Edit `/_includes/<workshop type>/schedule.html`, `syllabus.html`:
 
-Make sure the times and lesson names are correct.
+Make sure the times and lesson names are correct.http://swcarpentry.github.io/r-novice-gapminder/
 
 #### Replace `/_includes/<workshop type>/intro.html` with:
 
