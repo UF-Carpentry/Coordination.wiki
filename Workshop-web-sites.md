@@ -10,7 +10,7 @@ Reitz Union Lat Lon: 29.646455,-82.347572
 
 ## Suggested edits
 
-### To index.html
+### To index.md
 
 Add a Registration section above the `<h2 id="general">General Information</h2>`. Example:
 
@@ -30,10 +30,14 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
       <!-- Registration is now full -->
     </strong></p>
 
-Also, edit the bottom section to make sure the schedule, syllabus, and installation requirements fit the workshop.
+**Also, edit the bottom section to make sure the schedule, syllabus, and installation requirements fit the workshop.**
 
 
 ### Software Carpentry template
+
+#### Edit `/_includes/<workshop type>/schedule.html`:
+
+Make sure the times and lesson names are correct.
 
 #### Replace `/_includes/<workshop type>/intro.html` with:
 
@@ -41,7 +45,7 @@ Also, edit the bottom section to make sure the schedule, syllabus, and installat
 
     <p>
       The UF Carpentries Club is offering a two day Software Carpentry workshop to help the
-      UF community get started learning Python and common software development tools such
+      UF community get started learning R and common software development tools such
       as the Unix shell, SQL, and Git. Need to learn some programming for a class? Have data
       you're scared to work with in Excel? Want to collaborate effectively with your peers?
       We were there once too. Come start learning with us.
