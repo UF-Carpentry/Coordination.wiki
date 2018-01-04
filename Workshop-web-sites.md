@@ -30,7 +30,7 @@ Add a Registration section above the `<h2 id="general">General Information</h2>`
       <!-- Registration is now full -->
     </strong></p>
 
-**Also, edit the bottom section to make sure the schedule, syllabus, and installation requirements fit the workshop.**
+**Also, edit the bottom section to make sure the installation requirements fit the workshop.**
 
 
 ### Software Carpentry template
