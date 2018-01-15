@@ -2,6 +2,8 @@
 
 **[Upcoming Events](Upcoming)**
 
+**[Workshop Stats](Stats)**
+
 ***
 
 [Board Members](Board-Members)
