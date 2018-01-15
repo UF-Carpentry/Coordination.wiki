@@ -1,3 +1,13 @@
+![Cumulative Participants](https://github.com/UF-Carpentry/Coordination/blob/master/graphs/cumulative_part.png)
+Cumulative participants over all workshops. Beginning of years are marked with vertical lines.
+
+***
+
+![Cumulative Workshops](https://github.com/UF-Carpentry/Coordination/blob/master/graphs/cumulative_wks.png)
+Cumulative number of workshops. Beginning of years are marked with vertical lines.
+
+***
+
 ![Participants](https://github.com/UF-Carpentry/Coordination/blob/master/graphs/participants_all.png)
 Participation by UF affiliation of all workshop attendees since 3/24/2016.
 
