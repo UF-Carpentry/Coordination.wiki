@@ -6,9 +6,9 @@ _January - April_: Multi-week Data Carpentry workshop
 
 _January 22 - 23_: Software Carpentry workshop
 
-_February_: Carpentry instructor training
+_February_: Carpentry workshop?
 
-_February_: Carpentry workshop
+_March 5 - 6_: Carpentry instructor training
 
 _March 20 - 21_: Data Carpentry workshop
 
