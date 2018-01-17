@@ -1,5 +1,7 @@
 **[Wiki Home](https://github.com/UF-Carpentry/Coordination/wiki)**
 
+**[Spring 2018 Elections](Elections)**
+
 **[Upcoming Events](Upcoming)**
 
 **[Workshop Stats](Stats)**
