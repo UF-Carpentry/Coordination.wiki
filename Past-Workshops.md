@@ -1,7 +1,7 @@
 
 Prior workshops (transfering the workshop site repos will break their links so they have to live at their initial organization forever.):
 
-* first instructor training
+* [training-florida-2016-01-21](https://swcarpentry.github.io/training-florida-2016-01-21/) (first instructor training)
 * [2016-03-24-UFII-SWC](http://weecology.github.io/2016-03-24-UFII-SWC/) (R Software Carpentry)
 * [2016-08-17-UF-Informatics-Institute](https://acislab.github.io/2016-08-17-UF-Informatics-Institute/) (R Software Carpentry)
 * [2016-10-17-uf](https://weecology.github.io/2016-10-17-uf/) (R Data Carpentry)
