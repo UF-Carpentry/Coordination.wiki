@@ -8,6 +8,8 @@
 
 ***
 
+[Past Workshops](Past-Workshops)
+
 [Board Members](Board-Members)
 
 [Club Charter](Club-Charter)
