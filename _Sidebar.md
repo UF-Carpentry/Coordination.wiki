@@ -8,7 +8,7 @@
 
 ***
 
-[Past Workshops](Past-Workshops)
+[Past Workshops](Past-Events)
 
 [Board Members](Board-Members)
 
