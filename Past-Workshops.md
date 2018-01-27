@@ -9,3 +9,7 @@ Prior workshops (transfering the workshop site repos will break their links so t
 * [2017-05-22-ttt-UFII](https://github.com/fmichonneau/2017-05-22-ttt-UFII) (second instructor training)
 * [2017-05-25-UF](https://weecology.github.io/2017-05-25-UF/) (Python Software Carpentry)
 * [2017-10-30-iDigBio-Summit-UFII](https://idigbio.github.io/2017-10-30-iDigBio-Summit-UFII/) (R Data Carpentry)
+* [2017-08-14-UFII-SwC](https://uf-carpentry.github.io/2017-08-14-UFII-SwC/) (Python Software Carpentry)
+* [2017-08-14-UFII-DC](https://uf-carpentry.github.io/2017-08-14-UFII-DC/) (R Data Carpentry)
+* [2017-08-18-Marston-RDay](https://uf-carpentry.github.io/2017-08-18-Marston-RDay/) (1 Day R Data Carpentry)
+* [2018-01-22-UFII](https://uf-carpentry.github.io/2018-01-22-UFII/) (R Software Carpentry)
