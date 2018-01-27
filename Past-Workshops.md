@@ -1,3 +1,4 @@
+## Workshops
 
 Prior workshops (transfering the workshop site repos will break their links so they have to live at their initial organization forever.):
 
@@ -13,3 +14,8 @@ Prior workshops (transfering the workshop site repos will break their links so t
 * [2017-08-14-UFII-DC](https://uf-carpentry.github.io/2017-08-14-UFII-DC/) (R Data Carpentry)
 * [2017-08-18-Marston-RDay](https://uf-carpentry.github.io/2017-08-18-Marston-RDay/) (1 Day R Data Carpentry)
 * [2018-01-22-UFII](https://uf-carpentry.github.io/2018-01-22-UFII/) (R Software Carpentry)
+
+## Other Events
+
+* 2018 January: [Board elections](Elections)
+
