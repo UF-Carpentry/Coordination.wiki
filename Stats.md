@@ -9,7 +9,7 @@ Cumulative number of workshops. Beginning of years are marked with vertical line
 ***
 
 ![Participants](https://github.com/UF-Carpentry/Coordination/blob/master/graphs/participants_all.png)
-Participation by UF affiliation of all workshop attendees since 3/24/2016.
+Participation by UF affiliation of all workshop attendees since 1/20/2016.
 
 ***
 
