@@ -2,13 +2,13 @@
 
 The UF Carpentries Club is a group of independent members of the UF community dedicated to providing structured pathways for our colleagues to learn informatics skills outside of the traditional university curriculum.
 
-Our main activity is teaching [Software](https://software-carpentry.org/) and [Data Carpentry](http://www.datacarpentry.org/) workshops. You can find information about the Club and our our work on this wiki. A good place to start is [our charter](Club-Charter).
+Our main activity is teaching [Software](https://software-carpentry.org/) and [Data Carpentry](http://www.datacarpentry.org/) workshops. You can find information about the Club and our work on this wiki. A good place to start is [our charter](Club-Charter).
 
 See our [upcoming events](Upcoming).
 
 Join our [mailing list](https://lists.ufl.edu/cgi-bin/wa?A0=INFORMATICS-TEACHING-L).
 
-Contact our board at 
+Contact our board at [ufcarpentry@gmail.com](mailto://ufcarpentry@gmail.com)
 
 Club activities are supported by:
 
