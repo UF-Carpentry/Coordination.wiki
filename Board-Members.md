@@ -1,6 +1,12 @@
 ## Current
 
-Our volunteer inaugural board has concluded its activities. A regular board will be elected in Spring 2018.
+* Simona Picardi
+* Hao Ye
+* Brian Stucky
+* Justin Millar
+* Kristina Riemer
+* Matthew Collins
+* Miao Sun
 
 ## Prior
 
