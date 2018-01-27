@@ -2,6 +2,18 @@
 
 The Spring 2018 elections will open on Friday 1/19/2018. Links to the ballot on ballotbin.com will be emailed to eligible voters during the day and will be due back by Wednesday 1/24/2018.
 
+### Results
+
+Elected are: 
+
+* Kristina Riemer
+* Justin Millar
+* Matthew Collins
+* Miao Sun
+* Hao Ye
+* Brian Stucky
+* Simona Picardi
+
 ### Candidates for board member (random order)
 
 (Voters will select 6 candidates)
