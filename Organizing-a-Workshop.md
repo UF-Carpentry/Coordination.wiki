@@ -2,26 +2,22 @@
 
 ## Schedule a room
 
-Alethea & Flora maintain a calendar for the UFII class room (24 people). Although the below form exists, they seem to respond best to direct emails especially if you have flexible dates you can describe.
-
-https://informatics.institute.ufl.edu/2016/03/room-reservation/
-
-The UFII classroom is used a lot now so it is best to book 4 weeks or better yet, a whole semester ahead.
+Alethea & Flora maintain a calendar for the UFII class room (24 people). Although there is a [room registration form](https://informatics.institute.ufl.edu/2016/03/room-reservation/), they seem to respond best to direct emails especially if you have flexible dates you can describe. The UFII classroom is used a lot now so it is best to book 4 weeks or better yet, a whole semester ahead.
 
 Other options include Marston Science Library L136 (28 people) but this is a tiled display wall and not very good for presentations, and Marston L308 (22 people) which has a clustered table style setup. Contact [Dan Maxwell](mailto:danielmaxwell@ufl.edu) to schedule these rooms or you can try these links for L136:
 
 http://guides.uflib.ufl.edu/collaboration/L136
 https://ufl.qualtrics.com/jfe/form/SV_eeT62ZFo4IqUf2J
 
-Reitz Union (free for departments) - https://www.union.ufl.edu/eventservices
+[Reitz Union (free for departments)](https://www.union.ufl.edu/eventservices)
 
 ## Registration page
 
-Alethea & Flora work with the [UF Conference Department](http://conferences.dce.ufl.edu/) the registration page and it takes them 2 weeks to do it so it’s good to get it started, preferably right when you're scheduling the room.
+Alethea & Flora work with the [UF Conference Department](http://conferences.dce.ufl.edu/) to set up the registration page and it takes them 2 weeks to do it so it’s good to get it started, preferably right when you're scheduling the room.
 
-They will need to know what to title the event ("Data Carpentry", "Software Carpentry", etc.), what to cap registration at (see room sizes above), and how much to charge.
+They will need to know what to title the event ("Data Carpentry", "Software Carpentry", etc.), what to cap registration at (see room sizes above), and how much to charge. Currently we are charging $46. $30 is our break even price on catering and the conference site charges a few dollars in credit card fees so $46 is the most we can charge and stay under $50 total. 
 
-Currently we are charging $46. $30 is our break even price on catering and the conference site charges a few dollars in credit card fees so $46 is the most we can charge and stay under $50 total. 
+They will give you a link to the registration form that is fully active so you need to not make it available to people to register with until you're read. Let Flora and Alethea know what date the registration should become public so they can include it in their announcements.
 
 ## Call for instructors
 
@@ -31,20 +27,11 @@ Need ideally 6 people to respond, 4 instructors and 2 helpers. Often people filt
 
 ## Workshop page and notify the Carpentries
 
-Copy over the current template into a Github organization. I’ve been using /acislab but if someone else is organizing, they should use their org. The UFII does not have a Github org but if we need to make one in the future, we can. Email Alethea. Templates:
+Setting up a workshop page has its own page of [instructions](Workshop-web-sites).
 
-https://github.com/swcarpentry/workshop-template
+The workshop web site is what provides the information to the Carpentries for tracking and documenting workshops so it should be set up before notifying them of the workshop to minimize emails. When it's up, use the request a workshop form for [Software](https://software-carpentry.org/workshops/request/) or [Data](https://amy.software-carpentry.org/forms/dc/request_selforganized/) Carpentry. In the notes, make sure it's clear that this is a self-organized workshop and we have instructors and include a link to the workshop web site. Ask for links to the pre and post survey results to be mailed to you.
 
-https://github.com/datacarpentry/workshop-template
-
-I include more verbiage on the index.html. See:
-
-https://acislab.github.io/2017-02-06-UF-Informatics-Institute/
-
-Don’t forget to update the survey and Etherpad links.
-
-
-Once the page is up email Maneesha or Erin to tell them that the workshop is happening and ask them to make the survey links.
+Someone from the Carpentries will email you the survey result links. That's how you'll know that your workshop will be listed in the surveys' drop downs. The survey results are confidential so do not share the links outside the Carpentries organizations.
 
 ## Advertise on UFII and other places
 
