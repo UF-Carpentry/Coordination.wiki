@@ -1,0 +1,126 @@
+## Contents
+
+## Schedule a room
+
+Alethea & Flora maintain a calendar for the UFII conference room and will approve requests from this form, email them if you don’t hear back in a couple days:
+
+https://informatics.institute.ufl.edu/2016/03/room-reservation/
+
+Other options: 
+Marston Science Library L136 but this is a tiled display wall and not very good for presentations, contact Dan Maxwell
+Reitz Union (free for departments) - https://www.union.ufl.edu/eventservices
+
+# Call for instructors
+
+Email individuals from the Software Carpentry map for Gainesville, FSU, and Orlando. Also include:
+
+Dan Maxwell
+Matt Gitzendanner
+
+Need ideally 6 people to respond, 4 instructors and 2 helpers. Often people filter in and out depending on meetings etc so there will usually be 3-5 people in the room at any time.
+
+Update: Also email informatics-teaching-l@lists.ufl.edu
+
+## Registration page
+
+Alethea & Flora do the registration page and it takes them 1 - 1.5 weeks to do it so it’s good to get it started.
+
+Cap registration at 24. There are 8 tables and 3 per table is 24. Usually there are a couple no-shows so if someone needs to be fit in or you want to offer seats to waitlisted people, it will probably happen
+
+
+## Workshop page and notify the Carpentries
+
+Copy over the current template into a Github organization. I’ve been using /acislab but if someone else is organizing, they should use their org. The UFII does not have a Github org but if we need to make one in the future, we can. Email Alethea. Templates:
+
+https://github.com/swcarpentry/workshop-template
+
+https://github.com/datacarpentry/workshop-template
+
+I include more verbiage on the index.html. See:
+
+https://acislab.github.io/2017-02-06-UF-Informatics-Institute/
+
+Don’t forget to update the survey and Etherpad links.
+
+
+Once the page is up email Maneesha or Erin to tell them that the workshop is happening and ask them to make the survey links.
+
+## Advertise on UFII and other places
+
+I’ve started maintaining a list of people who have asked about the next workshop in the “Next” shared folder on the Google Drive. Ask Alethea and Flora if they have anyone who has contacted them as well. I’ve sent out a special email (BCC’ed) to these people the day before announcing the workshop to everyone else to give them a chance to sign up first:
+
+“
+Hello!
+
+You're receiving this email because you were waitlisted for a previous Software or Data Carpentry workshop and we wanted to give you the first opportunity to register for our next one Monday and Tuesday February 6 & 7. We'll be sending out the public invitation tomorrow (Tuesday) morning. You can find more details on the workshop web site:
+
+https://acislab.github.io/2017-02-06-UF-Informatics-Institute/
+
+And the registration page is here:
+
+http://reg.conferences.dce.ufl.edu/SSP/1400059115
+
+
+We hope you can make it!
+“
+
+Flora has been sending out ads to the UFII email list. Ask to proof her copy though since the Software vs Data Carpentry distinction isn’t clear to her and sometimes the details about what will be taught is wrong/different from last time.
+
+## Catering
+
+Alethea and Flora do all the catering now. They will also look at the registration to see the vegetarian/vegan splits and order appropriately.
+
+## Pre-workshop Survey reminder email
+
+2 days or the prior Thursday I send out something like this BCC’ed to all the registrants:
+
+“
+I hope everyone is excited for the Software Carpentry workshop on Monday and Tuesday at the UF Informatics Institute next week! We will be starting at 9:00 am on Monday but there will be some breakfast items available if you want to come a bit early. Also, if you need help getting any of the software installed that is listed on the workshop page[1], we will be available to help starting at 8:00.
+
+Before you come to the workshop, please take a few minutes to fill out our pre-workshop survey. This information is used by us and by the Software Carpentry organization to help us improve and it is vital to our being able to demonstrate our value to the institutions who support us:
+
+https://www.surveymonkey.com/r/swc_pre_workshop_v1?workshop_id=2017-02-06-UF-Informatics-Institute
+
+
+If you have any questions between now and the workshop, please feel free to email us. Thank you and we'll see you there!
+
+
+[1] https://acislab.github.io/2017-02-06-UF-Informatics-Institute/
+
+“
+
+
+## Post workshop Survey reminder email
+
+The morning after the workshop I send something like this:
+
+“
+Thank you everyone for attending Software Carpentry Monday and Tuesday this week. We all hope you enjoyed the workshop and you are eager to continue learning.
+
+If you have not already, could you please take a few minutes to complete our post-workshop survey. This helps not only us at UF, but the entire Software Carpentry community improve our workshops:
+
+https://www.surveymonkey.com/r/swc_post_workshop_v1?workshop_id=2017-02-06-UF-Informatics-Institute
+
+
+The Etherpad contains the notes everyone took during the workshop and will remain available "forever" for your reference[1]. You can also find the Software Carpentry lessons we used on the Software Carpentry web site[2-6]. We encourage you to work through them on your own a second time to cement what you learned (or catch what you missed).
+
+Finally, here are some opportunities for you to keep learning at UF:
+
+Join Software Carpentry (or Data Carpentry): http://software-carpentry.org/join/ 
+
+UF R Drop-in: Wednesdays 4-6 PM in Marston Science L136 - https://lists.ufl.edu/cgi-bin/wa?A2=ind17&L=R-USERS-L&T=0&F=&S=&P=1337
+
+Gainesville R Meetup: First Tuesdays at UFII, https://www.meetup.com/R-Users-Group-Gainesville-FL/
+
+Data Science and Informatics Student organization: DataSciUF on Facebook or http://www.dsiufl.org
+
+
+Thank you for attending!  If you are interested in being a helper at a future UF workshop or in joining the UF Carpentries community, please get in touch with one of us.
+
+
+[1] http://pad.software-carpentry.org/2017-02-06-UF-Informatics-Institute
+[2] Shell: http://swcarpentry.github.io/shell-novice
+[3] R: http://swcarpentry.github.io/r-novice-gapminder
+[4] Git: http://swcarpentry.github.io/git-novice
+[5] SQL: http://swcarpentry.github.io/sql-novice-survey
+[6] Wrap-up script: https://github.com/mjcollin/swc_r_example
