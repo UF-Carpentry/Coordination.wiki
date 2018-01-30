@@ -80,6 +80,23 @@ If you have any questions between now and the workshop, please feel free to emai
 
 “
 
+## Registration list
+
+Aletha and Flora can send two kinds of reports about the registered attendees. Ask for the one that includes emails. I've then been manually copying and pasting information from the report into a Registrants Google doc in the workshop's Google drive folder. Include the following columns, using Google searches to complete affiliation and department if needed:
+
+```
+First_Name
+Last_Name
+Email
+Affiliation
+Department
+Attended_1
+Attended_2
+```
+
+Take attendance and ask people to sign up at the workshop and update the attended columns to mark off who comes. Only people who attend both days can get certificates and should be put in the Carpentry database (see below).
+
+This registrants list gets merged with the master list and forms the basis for out [stats page](Stats) so please keep it accurate.
 
 ## Post workshop Survey reminder email
 
