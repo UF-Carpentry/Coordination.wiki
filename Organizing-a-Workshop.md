@@ -34,24 +34,27 @@ The workshop web site is what provides the information to the Carpentries for tr
 
 Someone from the Carpentries will email you the survey result links. That's how you'll know that your workshop will be listed in the surveys' drop downs. The survey results are confidential so do not share the links outside the Carpentries organizations.
 
+## Pre-announce to waitlist
+
+I’ve started maintaining a list of people who have asked about the next workshop in the “Next” shared folder on the Google Drive. Ask Alethea and Flora if they have anyone who has contacted them as well. I’ve sent out a special email (BCC’ed) to these people the day before announcing the workshop to everyone else to give them a chance to sign up first. A sample email:
+
+> Hello!
+
+> You're receiving this email because you were waitlisted for a previous Software or Data Carpentry workshop and we wanted to give you the first opportunity to register for our next one Monday and Tuesday February 6 & 7. We'll be sending out the public invitation tomorrow (Tuesday) morning. You can find more details on the workshop web site:
+
+> https://acislab.github.io/2017-02-06-UF-Informatics-Institute/
+
+> And the registration page is here:
+
+> http://reg.conferences.dce.ufl.edu/SSP/1400059115
+
+
+> We hope you can make it!
+
+
 ## Advertise on UFII and other places
 
-I’ve started maintaining a list of people who have asked about the next workshop in the “Next” shared folder on the Google Drive. Ask Alethea and Flora if they have anyone who has contacted them as well. I’ve sent out a special email (BCC’ed) to these people the day before announcing the workshop to everyone else to give them a chance to sign up first:
 
-“
-Hello!
-
-You're receiving this email because you were waitlisted for a previous Software or Data Carpentry workshop and we wanted to give you the first opportunity to register for our next one Monday and Tuesday February 6 & 7. We'll be sending out the public invitation tomorrow (Tuesday) morning. You can find more details on the workshop web site:
-
-https://acislab.github.io/2017-02-06-UF-Informatics-Institute/
-
-And the registration page is here:
-
-http://reg.conferences.dce.ufl.edu/SSP/1400059115
-
-
-We hope you can make it!
-“
 
 Flora has been sending out ads to the UFII email list. Ask to proof her copy though since the Software vs Data Carpentry distinction isn’t clear to her and sometimes the details about what will be taught is wrong/different from last time.
 
