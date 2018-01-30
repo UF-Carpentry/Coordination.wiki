@@ -17,4 +17,6 @@
 [Meeting Minutes](Meeting-Minutes)
 
 **Operations**
+* [Organizing a Workshop](Organizing-a-Workshop)
 * [Creating Workshop Sites](Workshop-web-sites)
+* [Workshop FAQ](Workshop-FAQ)
