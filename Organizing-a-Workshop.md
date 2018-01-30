@@ -2,31 +2,32 @@
 
 ## Schedule a room
 
-Alethea & Flora maintain a calendar for the UFII conference room and will approve requests from this form, email them if you don’t hear back in a couple days:
+Alethea & Flora maintain a calendar for the UFII class room (24 people). Although the below form exists, they seem to respond best to direct emails especially if you have flexible dates you can describe.
 
 https://informatics.institute.ufl.edu/2016/03/room-reservation/
 
-Other options: 
-Marston Science Library L136 but this is a tiled display wall and not very good for presentations, contact Dan Maxwell
+The UFII classroom is used a lot now so it is best to book 4 weeks or better yet, a whole semester ahead.
+
+Other options include Marston Science Library L136 (28 people) but this is a tiled display wall and not very good for presentations, and Marston L308 (22 people) which has a clustered table style setup. Contact [Dan Maxwell](mailto:danielmaxwell@ufl.edu) to schedule these rooms or you can try these links for L136:
+
+http://guides.uflib.ufl.edu/collaboration/L136
+https://ufl.qualtrics.com/jfe/form/SV_eeT62ZFo4IqUf2J
+
 Reitz Union (free for departments) - https://www.union.ufl.edu/eventservices
-
-# Call for instructors
-
-Email individuals from the Software Carpentry map for Gainesville, FSU, and Orlando. Also include:
-
-Dan Maxwell
-Matt Gitzendanner
-
-Need ideally 6 people to respond, 4 instructors and 2 helpers. Often people filter in and out depending on meetings etc so there will usually be 3-5 people in the room at any time.
-
-Update: Also email informatics-teaching-l@lists.ufl.edu
 
 ## Registration page
 
-Alethea & Flora do the registration page and it takes them 1 - 1.5 weeks to do it so it’s good to get it started.
+Alethea & Flora work with the [UF Conference Department](http://conferences.dce.ufl.edu/) the registration page and it takes them 2 weeks to do it so it’s good to get it started, preferably right when you're scheduling the room.
 
-Cap registration at 24. There are 8 tables and 3 per table is 24. Usually there are a couple no-shows so if someone needs to be fit in or you want to offer seats to waitlisted people, it will probably happen
+They will need to know what to title the event ("Data Carpentry", "Software Carpentry", etc.), what to cap registration at (see room sizes above), and how much to charge.
 
+Currently we are charging $46. $30 is our break even price on catering and the conference site charges a few dollars in credit card fees so $46 is the most we can charge and stay under $50 total. 
+
+## Call for instructors
+
+The [informatics-teaching-l@lists.ufl.edu](https://lists.ufl.edu/cgi-bin/wa?A0=INFORMATICS-TEACHING-L) is the best place to look for instructors. You can also look at the Software Carpentry [Our Team](https://software-carpentry.org/team/) to see if anyone new pops up but this page has not been maintained a while.
+
+Need ideally 6 people to respond, 4 instructors and 2 helpers. Often people filter in and out depending on meetings etc so there will usually be 3-5 people in the room at any time.
 
 ## Workshop page and notify the Carpentries
 
