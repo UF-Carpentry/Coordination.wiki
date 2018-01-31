@@ -99,31 +99,27 @@ This registrants list gets merged with the master list and forms the basis for o
 
 The morning after the workshop I send something like this BCC'ed to everyone who came:
 
->Thank you everyone for attending Software Carpentry Monday and Tuesday this week. We all hope you enjoyed the workshop and you are eager to continue learning.
+>Thank you for coming to Software Carpentry this week. We hope that you enjoyed the workshop and learned a lot about shell, R, git, and SQL. 
 >
->If you have not already, could you please take a few minutes to complete our post-workshop survey. This helps not only us at UF, but the entire Software Carpentry community improve our workshops:
+> If you have not done so already, please complete the post-workshop survey. This survey is shared with the international Carpentries organization and helps both them and us improve our workshops and demonstrate our value:
 >
->https://www.surveymonkey.com/r/swc_post_workshop_v1?workshop_id=2017-02-06-UF-Informatics-Institute
+> <post workshop survey>
 >
->The Etherpad contains the notes everyone took during the workshop and will remain available "forever" for your reference[1]. You can also find the Software Carpentry lessons we used on the Software Carpentry web site[2-6]. We encourage you to work through them on your own a second time to cement what you learned (or catch what you missed).
+> The workshop web site contains links to the lessons we used. We encourage you to spend time on your own reviewing them to cement what you learned. The lessons also include more material than we covered and are written in a narrative style so they are a good next step even if you feel comfortable with what was presented in the workshop. At the bottom of the Etherpad, you can find links to the workshop site and all the other resources at UF that were on the final wrap-up slide:
 >
->Finally, here are some opportunities for you to keep learning at UF:
+> <etherpad>
 >
->Join Software Carpentry (or Data Carpentry): http://software-carpentry.org/join/ 
+> The UF Carpentry club is always looking for people who are interested in making these workshops happen: helpers, instructors, and supporters. Please consider joining our listserve linked at the bottom of the Etherpad to keep up with our activities and opportunities to participate.
 >
-UF R Drop-in: Wednesdays 4-6 PM in Marston Science L136 - https://lists.ufl.edu/cgi-bin/wa?A2=ind17&L=R-USERS-L&T=0&F=&S=&P=1337
-
-Gainesville R Meetup: First Tuesdays at UFII, https://www.meetup.com/R-Users-Group-Gainesville-FL/
-
-Data Science and Informatics Student organization: DataSciUF on Facebook or http://www.dsiufl.org
+> If you would like a certificate of participation, please send me an email with your name as you would like it to appear and I'll email you a PDF in a few days.
+>
+> Thank you again and we hope you enjoy continuing to learn.
 
 
-Thank you for attending!  If you are interested in being a helper at a future UF workshop or in joining the UF Carpentries community, please get in touch with one of us.
+## List of participants to Carpentries
 
+The Carpenties need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.
 
-[1] http://pad.software-carpentry.org/2017-02-06-UF-Informatics-Institute
-[2] Shell: http://swcarpentry.github.io/shell-novice
-[3] R: http://swcarpentry.github.io/r-novice-gapminder
-[4] Git: http://swcarpentry.github.io/git-novice
-[5] SQL: http://swcarpentry.github.io/sql-novice-survey
-[6] Wrap-up script: https://github.com/mjcollin/swc_r_example
+## Workshop certificates
+
+Work in progress.
