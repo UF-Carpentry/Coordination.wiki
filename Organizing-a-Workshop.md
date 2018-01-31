@@ -61,25 +61,6 @@ Flora has been sending out ads to the UFII email list. Ask to proof her copy tho
 
 Alethea and Flora do all the catering now. They will also look at the registration to see the vegetarian/vegan splits and order appropriately.
 
-## Pre-workshop Survey reminder email
-
-2 days or the prior Thursday I send out something like this BCC’ed to all the registrants:
-
-“
-I hope everyone is excited for the Software Carpentry workshop on Monday and Tuesday at the UF Informatics Institute next week! We will be starting at 9:00 am on Monday but there will be some breakfast items available if you want to come a bit early. Also, if you need help getting any of the software installed that is listed on the workshop page[1], we will be available to help starting at 8:00.
-
-Before you come to the workshop, please take a few minutes to fill out our pre-workshop survey. This information is used by us and by the Software Carpentry organization to help us improve and it is vital to our being able to demonstrate our value to the institutions who support us:
-
-https://www.surveymonkey.com/r/swc_pre_workshop_v1?workshop_id=2017-02-06-UF-Informatics-Institute
-
-
-If you have any questions between now and the workshop, please feel free to email us. Thank you and we'll see you there!
-
-
-[1] https://acislab.github.io/2017-02-06-UF-Informatics-Institute/
-
-“
-
 ## Registration list
 
 Aletha and Flora can send two kinds of reports about the registered attendees. Ask for the one that includes emails. I've then been manually copying and pasting information from the report into a Registrants Google doc in the workshop's Google drive folder. Include the following columns, using Google searches to complete affiliation and department if needed:
@@ -98,24 +79,38 @@ Take attendance and ask people to sign up at the workshop and update the attende
 
 This registrants list gets merged with the master list and forms the basis for out [stats page](Stats) so please keep it accurate.
 
+## Pre-workshop Survey reminder email
+
+2 days or the prior Thursday I send out something like this BCC’ed to all the registrants:
+
+
+>I hope everyone is excited for the Software Carpentry workshop on <days> at the UF Informatics Institute next week! We will be starting at 9:00 am on Monday but there will be some breakfast items available if you want to come a bit early. Also, if you need help getting any of the software installed that is listed on the workshop page[1], we will be available to help starting at 8:00.
+>
+>Before you come to the workshop, please take a few minutes to fill out our pre-workshop survey. This information is used by us and by the Carpentry organization to help us improve and it is vital to our being able to demonstrate our value to the institutions who support us:
+>
+><workshop pre sruvey link>
+>
+>If you have any questions between now and the workshop, please feel free to email us. Thank you and we'll see you there!
+>
+>[1] <workshop web site>
+
+
 ## Post workshop Survey reminder email
 
-The morning after the workshop I send something like this:
+The morning after the workshop I send something like this BCC'ed to everyone who came:
 
-“
-Thank you everyone for attending Software Carpentry Monday and Tuesday this week. We all hope you enjoyed the workshop and you are eager to continue learning.
-
-If you have not already, could you please take a few minutes to complete our post-workshop survey. This helps not only us at UF, but the entire Software Carpentry community improve our workshops:
-
-https://www.surveymonkey.com/r/swc_post_workshop_v1?workshop_id=2017-02-06-UF-Informatics-Institute
-
-
-The Etherpad contains the notes everyone took during the workshop and will remain available "forever" for your reference[1]. You can also find the Software Carpentry lessons we used on the Software Carpentry web site[2-6]. We encourage you to work through them on your own a second time to cement what you learned (or catch what you missed).
-
-Finally, here are some opportunities for you to keep learning at UF:
-
-Join Software Carpentry (or Data Carpentry): http://software-carpentry.org/join/ 
-
+>Thank you everyone for attending Software Carpentry Monday and Tuesday this week. We all hope you enjoyed the workshop and you are eager to continue learning.
+>
+>If you have not already, could you please take a few minutes to complete our post-workshop survey. This helps not only us at UF, but the entire Software Carpentry community improve our workshops:
+>
+>https://www.surveymonkey.com/r/swc_post_workshop_v1?workshop_id=2017-02-06-UF-Informatics-Institute
+>
+>The Etherpad contains the notes everyone took during the workshop and will remain available "forever" for your reference[1]. You can also find the Software Carpentry lessons we used on the Software Carpentry web site[2-6]. We encourage you to work through them on your own a second time to cement what you learned (or catch what you missed).
+>
+>Finally, here are some opportunities for you to keep learning at UF:
+>
+>Join Software Carpentry (or Data Carpentry): http://software-carpentry.org/join/ 
+>
 UF R Drop-in: Wednesdays 4-6 PM in Marston Science L136 - https://lists.ufl.edu/cgi-bin/wa?A2=ind17&L=R-USERS-L&T=0&F=&S=&P=1337
 
 Gainesville R Meetup: First Tuesdays at UFII, https://www.meetup.com/R-Users-Group-Gainesville-FL/
