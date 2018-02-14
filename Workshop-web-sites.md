@@ -54,7 +54,8 @@ Make sure the times and lesson names are correct.http://swcarpentry.github.io/r-
       Our instructors are trained by the Carpentries in evidence-based pedagogy and our 
       materials have been developed collaboratively over years by dozens of contributors.
       The <a href="https://informatics.institute.ufl.edu/">University of Florida Informatics Institute</a>
-      has generously volunteered space and resources for this workshop in order to
+      and <a href="https://biodiversity.institute.ufl.edu/">Biodiversity Institute</a>
+      have generously volunteered space and resources for this workshop in order to
       advance the skillset of the UF community. The organizers, instructors, and helpers 
       are volunteering their time to help UF, and you!
     </p>
@@ -96,7 +97,8 @@ Make sure the times and lesson names are correct.http://swcarpentry.github.io/r-
       Our instructors are trained by the Carpentries in evidence-based pedagogy and our 
       materials have been developed collaboratively over years by dozens of contributors.
       The <a href="https://informatics.institute.ufl.edu/">University of Florida Informatics Institute</a>
-      has generously volunteered space and resources for this workshop in order to
+      and <a href="https://biodiversity.institute.ufl.edu/">Biodiversity Institute</a>
+      have generously volunteered space and resources for this workshop in order to
       advance the skillset of the UF community. The organizers, instructors, and helpers 
       are volunteering their time to help UF, and you!
     </p>
