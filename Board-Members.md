@@ -1,12 +1,12 @@
 ## Current
 
-* [Simona Picardi](simona.picardi.ufl.edu)
-* [Hao Ye](hao.ye@weecology.org)
-* [Brian Stucky](stuckyb@flmnh.ufl.edu)
-* [Justin Millar](jjmillar@ufl.edu)
+* [Simona Picardi](mailto:simona.picardi.ufl.edu)
+* [Hao Ye](mailto:hao.ye@weecology.org)
+* [Brian Stucky](mailto:stuckyb@flmnh.ufl.edu)
+* [Justin Millar](mailto:jjmillar@ufl.edu)
 * [Kristina Riemer](mailto:kristina.riemer@weecology.org)
 * [Matthew Collins](mailto:mcollins@acis.ufl.edu)
-* [Miao Sun](cactus@ufl.edu)
+* [Miao Sun](mailto:cactus@ufl.edu)
 
 ## Prior
 
