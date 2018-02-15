@@ -5,7 +5,7 @@
 * Brian Stucky
 * Justin Millar
 * Kristina Riemer
-* Matthew Collins
+* [Matthew Collins](mailto:mcollins@acis.ufl.edu)
 * Miao Sun
 
 ## Prior
