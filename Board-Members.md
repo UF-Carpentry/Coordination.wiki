@@ -1,6 +1,6 @@
 ## Current
 
-* [Simona Picardi](mailto:simona.picardi.ufl.edu)
+* [Simona Picardi](mailto:simona.picardi@ufl.edu)
 * [Hao Ye](mailto:hao.ye@weecology.org)
 * [Brian Stucky](mailto:stuckyb@flmnh.ufl.edu)
 * [Justin Millar](mailto:jjmillar@ufl.edu)
