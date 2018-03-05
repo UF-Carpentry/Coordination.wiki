@@ -12,7 +12,7 @@ _February_: Carpentry workshop?
 
 _March 5 - 6_: [Carpentry instructor training](https://fmichonneau.github.io/2018-03-05-UF-ttt/)
 
-_March 20 - 21_: Data Carpentry workshop
+_March 20 - 21_: [Data Carpentry workshop](https://uf-carpentry.github.io/2018-03-20-UFDataSymposium/)
 
 
 ## Events for 2017
