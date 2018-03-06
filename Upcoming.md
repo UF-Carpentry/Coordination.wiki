@@ -8,11 +8,10 @@ https://docs.google.com/spreadsheets/d/1P3m6Ha40tVTx9Sz6KhFs000Q6fknuJeIQ1-VOroF
 
 _January - April_: [Multi-week Data Carpentry workshop](https://ufrmeetup.github.io/2018-01-18-UF-R/)
 
-_February_: Carpentry workshop?
-
 _March 5 - 6_: [Carpentry instructor training](https://fmichonneau.github.io/2018-03-05-UF-ttt/)
 
 _March 20 - 21_: [Data Carpentry workshop](https://uf-carpentry.github.io/2018-03-20-UFDataSymposium/)
 
+_April 23 - 24_: [Data Carpentry workshop FLREC (Ft. Lauderdale]()
 
 ## Events for 2017
