@@ -12,6 +12,8 @@ _March 5 - 6_: [Carpentry instructor training](https://fmichonneau.github.io/201
 
 _March 20 - 21_: [Data Carpentry workshop](https://uf-carpentry.github.io/2018-03-20-UFDataSymposium/)
 
+_April 12 - 13_: [Carpentries Bug BBQ]
+
 _April 23 - 24_: [Data Carpentry workshop FLREC (Ft. Lauderdale]()
 
 ## Events for 2017
