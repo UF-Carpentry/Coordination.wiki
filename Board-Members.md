@@ -10,7 +10,7 @@
 
 ## Prior
 
-### Fall 2018 Inaugural Board
+### Fall 2017 Inaugural Board
 
 * Erica Christensen
 * Miao Sun
