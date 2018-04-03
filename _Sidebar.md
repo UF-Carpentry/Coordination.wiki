@@ -10,6 +10,8 @@
 
 [Board Members](Board-Members)
 
+[Travel Awards](Travel-Awards)
+
 [Club Charter](Club-Charter)
 
 [Elections](Elections)
