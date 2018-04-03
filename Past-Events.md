@@ -15,7 +15,7 @@ Prior workshops (transfering the workshop site repos will break their links so t
 * [2017-08-18-Marston-RDay](https://uf-carpentry.github.io/2017-08-18-Marston-RDay/) (1 Day R Data Carpentry)
 * [2018-01-22-UFII](https://uf-carpentry.github.io/2018-01-22-UFII/) (R Software Carpentry)
 * [2018-01-18-UF-R](https://ufrmeetup.github.io/2018-01-18-UF-R/) (Multi-week R Data Carpentry workshop)
-* [2018-03-05-UF-ttt](https://fmichonneau.github.io/2018-03-05-UF-ttt/) (Carpentry instructor training)
+* [2018-03-05-UF-ttt](https://fmichonneau.github.io/2018-03-05-UF-ttt/) (3rd Carpentry instructor training)
 * [2018-03-20-UFDataSymposium](https://uf-carpentry.github.io/2018-03-20-UFDataSymposium/) (R Data Carpentry workshop)
 
 ## Other Events
