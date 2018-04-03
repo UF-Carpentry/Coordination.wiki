@@ -29,7 +29,7 @@ Before calling for applications, the board will select three members who will no
 * Availability of funds to pay the selected award amount
 * Whether the applicant has been funded before (new awardees will be preferred)
 * Applicant’s statement on the importance of the event to their professional development
-* Likelihood of any additional required funds for travel being available (if applicable)
+* Likelihood that the applicant will be able to find funding for all travel costs either through this award or in combination with other funds
 * Frequency of instructing at club events
 
 Awardees must have the unanimous support of the members of the committee. If no application received unanimous support, no awards will be made that application period.
