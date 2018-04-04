@@ -1,0 +1,41 @@
+Hi all,
+
+The UF Carpentry Club would like to invite you to participate in the upcoming Carpentries Bug BBQ - a collaborative lesson development event for Carpentries workshops. Special focus will be given on preparing the **Social Science** and **Geospatial** lessons ready for teaching, so this is a great opportunity to provide input or get a sneak peak on lesson content!
+
+## Event Details
+|   |   |
+|---|---|
+|location | UF Informatics Institute Lecture Room (432 Newell Dr. CISE Bldg. E252)|
+|date/time | 2018, April 13 – 1pm to 5pm EST (GitHub intro starts at 1pm)|
+|registration | none required, but please sign up to the google calendar event so that we can get a headcount for snacks|
+|what to bring | laptop, charger, enthusiasm!|
+
+## FAQ
+#### Q: Do I have to participate for the whole time? I saw that the event is starts on April 12 at 9am…
+
+You are welcome to participate whenever you like. The Bug BBQ is a distributed, global event set up to provide focused effort on improving the Carpentries lessons. We are only planning to have a physical space set up at the designated time and location, but you can participate remotely.
+
+#### Q: Do I need to know how to use Git/GitHub to participate?
+
+We will go over how to setup and use a GitHub account to participate. No advance knowledge is required.
+
+#### Q: Do I need to be familiar with coding and the lesson content to contribute?
+
+Nope! The lessons will have a list of “issues” - existing problems to be fixed. Some of the issues may be tagged “good first issue”, which will be accessible to everyone. Correcting typos and clarifying the existing writing are helpful, too, even if there is not a specific “issue” for that already. You can also create issues if you identify new problems or want to suggest improvements.
+
+There will also be a chatroom where the lesson maintainers will help to coordinate the work.
+
+#### Q: Can I work on the other Carpentries lessons (other than geospatial and social sciences)?
+
+Yes! They may have fewer issues and the lesson maintainers may not be online to help guide contributions, but you are welcome to work on any of the lessons. You can do this at any time, actually, but with slightly less fanfare than a Bug BBQ event. :)
+
+#### Q: What do I get out of it?
+
+Sadly, we can’t pay you, or give you course credit. However, your contributions to the lessons DO get recorded, so there is a public record for your work. Since Carpentries workshops are taught worldwide and attended widely (we’ve had over 250 participants at UF alone in the last ~2 years), your contributions will have a huge impact. Contributing to lessons is also a factor we consider for instructor training and is a requirement for the checkout procedures for newly trained instructors. Did we mention the snacks?
+
+#### Q: Where can I learn more?
+
+The official website for the Carpentries Bug BBQ is https://carpentries.github.io/2018-04-bug-bbq/
+
+The UF Carpentry Club is maintaining its own page to handle local info at UF here, which includes updates to this FAQ:
+***
