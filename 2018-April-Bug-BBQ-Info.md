@@ -7,7 +7,7 @@ The UF Carpentry Club would like to invite you to participate in the upcoming Ca
 |---|---|
 |location | UF Informatics Institute Lecture Room (432 Newell Dr. CISE Bldg. E252)|
 |date/time | 2018, April 13 – 1pm to 5pm EST (GitHub intro starts at 1pm)|
-|registration | none required, but please sign up to the google calendar event so that we can get a headcount for snacks|
+|registration | none required, but please sign up to the [google calendar event](https://calendar.google.com/event?action=TEMPLATE&tmeid=MDhsZGxzMWFlMHRqY3RiaGRxaXB1b29ic3QgbGhvcGl0YWxpZmllZEBt&tmsrc=lhopitalified%40gmail.com) so that we can get a headcount for snacks|
 |what to bring | laptop, charger, enthusiasm!|
 
 ## FAQ
