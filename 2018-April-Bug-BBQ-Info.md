@@ -38,4 +38,4 @@ Sadly, we can’t pay you, or give you course credit. However, your contribution
 The official website for the Carpentries Bug BBQ is https://carpentries.github.io/2018-04-bug-bbq/
 
 The UF Carpentry Club is maintaining its own page to handle local info at UF here, which includes updates to this FAQ:
-***
+https://github.com/UF-Carpentry/Coordination/wiki/2018-April-Bug-BBQ-Info
