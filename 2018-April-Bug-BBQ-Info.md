@@ -10,6 +10,13 @@ The UF Carpentry Club would like to invite you to participate in the upcoming Ca
 |registration | none required, but please sign up to the [google calendar event](https://calendar.google.com/event?action=TEMPLATE&tmeid=MDhsZGxzMWFlMHRqY3RiaGRxaXB1b29ic3QgbGhvcGl0YWxpZmllZEBt&tmsrc=lhopitalified%40gmail.com) so that we can get a headcount for snacks|
 |what to bring | laptop, charger, enthusiasm!|
 
+## Schedule
+
+|   |   |
+|---|---|
+|1pm - 2:30pm (optional) | Intro to Git/GitHub (adapted from the SWC [lesson](https://swcarpentry.github.io/git-novice/))|
+|1pm - 5pm  | 2018, April 13 – 1pm to 5pm EST (GitHub intro starts at 1pm)|
+
 ## FAQ
 #### Q: Do I have to participate for the whole time? I saw that the event is starts on April 12 at 9am…
 
@@ -17,7 +24,7 @@ You are welcome to participate whenever you like. The Bug BBQ is a distributed, 
 
 #### Q: Do I need to know how to use Git/GitHub to participate?
 
-We will go over how to setup and use a GitHub account to participate. No advance knowledge is required.
+From 1pm to 2:30pm, we will go over using Git and GitHub to participate, based off of the Software Carpentry [lesson](https://swcarpentry.github.io/git-novice/). This is optional, so if you are already familiar with using GitHub and submitting pull requests, please feel free to show up at any time to participate. Several of us will also be around to help troubleshoot if you're feeling rusty, or use Git but haven't collaborated using GitHub before.
 
 #### Q: Do I need to be familiar with coding and the lesson content to contribute?
 
