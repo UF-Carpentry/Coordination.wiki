@@ -38,7 +38,13 @@ Yes! They may have fewer issues and the lesson maintainers may not be online to 
 
 #### Q: What do I get out of it?
 
-Sadly, we can’t pay you, or give you course credit. However, your contributions to the lessons DO get recorded, so there is a public record for your work. Since Carpentries workshops are taught worldwide and attended widely (we’ve had over 250 participants at UF alone in the last ~2 years), your contributions will have a huge impact. Contributing to lessons is also a factor we consider for instructor training and is a requirement for the checkout procedures for newly trained instructors. Did we mention the snacks?
+* Sadly, we can’t pay you or give you course credit. However, your contributions to the lessons DO get recorded, so there is a public record for your work. Lesson are released publicly on Zenodo, which means that they come with DOIs that can be cited. For example, [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.838762.svg)](https://doi.org/10.5281/zenodo.838762)
+
+* Since Carpentries workshops are taught worldwide and attended widely (we’ve had over 250 participants at UF alone in the last ~2 years), your contributions will also have a huge impact.
+
+* Contributing to lessons is additionally a factor we consider for instructor training and a requirement for the checkout procedures for newly trained instructors.
+
+* Did we mention the snacks?
 
 #### Q: Where can I learn more?
 
