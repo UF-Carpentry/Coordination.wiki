@@ -7,7 +7,7 @@ The UF Carpentry Club would like to invite you to participate in the upcoming Ca
 |---|---|
 |location | UF Informatics Institute Lecture Room (432 Newell Dr. CISE Bldg. E252)|
 |date/time | 2018, April 13 – 1pm to 5pm EST (GitHub intro starts at 1pm)|
-|registration | none required, but please sign up to the [google calendar event](https://calendar.google.com/event?action=TEMPLATE&tmeid=MDhsZGxzMWFlMHRqY3RiaGRxaXB1b29ic3QgbGhvcGl0YWxpZmllZEBt&tmsrc=lhopitalified%40gmail.com) so that we can get a headcount for snacks|
+|registration | none required, but please sign up in the [etherpad](http://pad.software-carpentry.org/2018-04-13-Bug-BBQ)  so that we can get a headcount for snacks|
 |what to bring | laptop, charger, enthusiasm!|
 
 ## Schedule
@@ -16,6 +16,12 @@ The UF Carpentry Club would like to invite you to participate in the upcoming Ca
 |---|---|
 |1pm - 2:30pm (optional) | Intro to Git/GitHub (adapted from the SWC [lesson](https://swcarpentry.github.io/git-novice/))|
 |1pm - 5pm  | open time for lesson contributions|
+
+## Important Links
+* Sign up on the [etherpad](http://pad.software-carpentry.org/2018-04-13-Bug-BBQ)!
+* Add the [event](https://calendar.google.com/event?action=TEMPLATE&tmeid=MDhsZGxzMWFlMHRqY3RiaGRxaXB1b29ic3QgbGhvcGl0YWxpZmllZEBt&tmsrc=lhopitalified%40gmail.com) to your calendar!
+* UF Site info: https://github.com/UF-Carpentry/Coordination/wiki/2018-April-Bug-BBQ-Info
+* Official website for the Carpentries Bug BBQ: https://carpentries.github.io/2018-04-bug-bbq/
 
 ## FAQ
 #### Q: Do I have to participate for the whole time? I saw that the event starts on April 12 at 9am…
