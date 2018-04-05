@@ -15,7 +15,7 @@ The UF Carpentry Club would like to invite you to participate in the upcoming Ca
 |   |   |
 |---|---|
 |1pm - 2:30pm (optional) | Intro to Git/GitHub (adapted from the SWC [lesson](https://swcarpentry.github.io/git-novice/))|
-|1pm - 5pm  | 2018, April 13 – 1pm to 5pm EST (GitHub intro starts at 1pm)|
+|1pm - 5pm  | open time for lesson contributions|
 
 ## FAQ
 #### Q: Do I have to participate for the whole time? I saw that the event starts on April 12 at 9am…
