@@ -18,7 +18,7 @@ The UF Carpentry Club would like to invite you to participate in the upcoming Ca
 |1pm - 5pm  | 2018, April 13 – 1pm to 5pm EST (GitHub intro starts at 1pm)|
 
 ## FAQ
-#### Q: Do I have to participate for the whole time? I saw that the event is starts on April 12 at 9am…
+#### Q: Do I have to participate for the whole time? I saw that the event starts on April 12 at 9am…
 
 You are welcome to participate whenever you like. The Bug BBQ is a distributed, global event set up to provide focused effort on improving the Carpentries lessons. We are only planning to have a physical space set up at the designated time and location, but you can participate remotely.
 
