@@ -20,7 +20,7 @@ At least twice a year, normally the start of the Spring (for spring/summer trave
 
 ### Special awards
 
-The board may vote to make special awards available for specific events the board considers important to the club goals outlined in the charter. Special awards require the approval of at least ⅔ of the board. The award amount will be determined by the board and applications will be solicited and evaluated as per regular awards with the exception that a statement of the applicant’s ability to meet the board’s goals will be ranked in place of the importance of the event to the applicant’s professional development (see below for more info on evaluation of applications).
+The board may vote to make special awards available for specific events the board considers important to the club goals outlined in the charter. Special awards require the approval of at least ⅔ of the board. All members of the UF community are eligible to respond to special award calls. The award amount will be determined by the board and applications will be solicited and evaluated as per regular awards with the exception that a statement of the applicant’s ability to meet the board’s goals will be ranked in place of the importance of the event to the applicant’s professional development (see below for more info on evaluation of applications).
 
 ### Evaluation of applications
 
@@ -30,6 +30,6 @@ Before calling for applications, the board will select three members who will no
 * Whether the applicant has been funded before (new awardees will be preferred)
 * Applicant’s statement on the importance of the event to their professional development
 * Likelihood that the applicant will be able to find funding for all travel costs either through this award or in combination with other funds
-* Frequency of instructing at club events
+* Prior contributions to the Carpentry Club such as teaching, meeting attendance, and board service
 
 Awardees must have the unanimous support of the members of the committee. If no application received unanimous support, no awards will be made that application period.
