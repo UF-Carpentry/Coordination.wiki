@@ -10,6 +10,6 @@ _April 6 - 10_: [Call for CarpentryCon travel award](https://goo.gl/forms/2yN6h5
 
 _April 13_: [Carpentries Bug BBQ](https://carpentries.github.io/2018-04-bug-bbq/)
 
-_April 23 - 24_: [Data Carpentry workshop FLREC (Ft. Lauderdale]()
+_April 23 - 24_: [Data Carpentry workshop FLREC (Ft. Lauderdale)](https://picardis.github.io/2018-04-23-uf-flrec/)
 
 ## Events for 2017
