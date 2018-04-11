@@ -1,3 +1,5 @@
+[2018-04-11 - Workshop study group](Study-2018-04-11)
+
 [2018-04-10 - Board](Board-2018-04-10)
 
 [2018-03-27 - Board](Board-2018-03-27)
