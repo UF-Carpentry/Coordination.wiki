@@ -5,6 +5,7 @@ For instructors and helpers, please see the signup sheet for opportunities to te
 https://docs.google.com/spreadsheets/d/1P3m6Ha40tVTx9Sz6KhFs000Q6fknuJeIQ1-VOroFdBs
 
 ## Events for 2018
+_June 25 - 26_: [Data Carpentry workshop @ UF Informatics Institute (UFII)](https://punama.github.io/2018-25-06-uf-dc/)
 
 _April 6 - 10_: [Call for CarpentryCon travel award](https://goo.gl/forms/2yN6h57S1mOUbI8h2)
 
