@@ -1,4 +1,4 @@
-[2018-05-23 - Board Meeting(Board-2018-05-23)
+[2018-05-23 - Board Meeting](Board-2018-05-23)
 
 [2018-04-11 - Workshop study group](Study-2018-04-11)
 
