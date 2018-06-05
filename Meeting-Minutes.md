@@ -1,3 +1,5 @@
+For newer minutes, please check the page on our website at https://www.uf-carpentry.org/minutes/
+
 [2018-05-22 - Board Meeting](Board-2018-05-22)
 
 [2018-04-11 - Workshop study group](Study-2018-04-11)
