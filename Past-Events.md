@@ -17,8 +17,13 @@ Prior workshops (transfering the workshop site repos will break their links so t
 * [2018-01-18-UF-R](https://ufrmeetup.github.io/2018-01-18-UF-R/) (Multi-week R Data Carpentry workshop)
 * [2018-03-05-UF-ttt](https://fmichonneau.github.io/2018-03-05-UF-ttt/) (3rd Carpentry instructor training)
 * [2018-03-20-UFDataSymposium](https://uf-carpentry.github.io/2018-03-20-UFDataSymposium/) (R Data Carpentry workshop)
+* [2018-04-23-uf-flrec](https://picardis.github.io/2018-04-23-uf-flrec/) (R Data Carpentry)
+
 
 ## Other Events
 
 * 2018 January: [Board elections](Elections)
+* 2018 April 6 - 10: [Call for CarpentryCon travel award](https://goo.gl/forms/2yN6h57S1mOUbI8h2)
+* 2018 April 13: [Carpentries Bug BBQ](https://carpentries.github.io/2018-04-bug-bbq/)
+
 
