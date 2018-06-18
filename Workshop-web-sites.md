@@ -1,4 +1,6 @@
-Website template (for both Software Carpentry and Data Carpentry): https://github.com/swcarpentry/workshop-template
+**FIXME: The instructions here are for when there were separate SwC and DC templates, update them for the new unified template.**
+
+Website template (for both Software Carpentry and Data Carpentry): https://github.com/swcarpentry/workshop-template.
 
 The default SwC and DC workshop web site templates have no context for the UF community. Below are some edits to add more information to them so people who visit the page can understand what this is, why it's being done, and who it doing it without needing to be explained separately. The makes the text on the page a whole advertisement that can be copy and pasted into emails or other directed announcements directly.
 
