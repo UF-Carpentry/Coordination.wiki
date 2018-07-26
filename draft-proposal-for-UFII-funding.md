@@ -13,7 +13,7 @@ The UF Carpentry Club plans to offer at least 6 informatics workshops per academ
 
 Since 2016, there have been 15* workshops with a total of 342 participants (average workshop size = 22.8). Participants have come from ~100 different UF departments, labs, and even groups external to UF (e.g. other local universities, visiting scholars, federal, state and local agencies). Graduate students form the bulk of our audience with over 52% of attendees. Staff, faculty, and outside participants are all well represented with 11% - 13% each. While we do not have feedback specifically from UF, a survey of Carpentries workshops worldwide found substantial improvements in programming skills and confidence, with ~75% of attendees recommending these workshops for others (https://carpentries.org/blog/2018/07/evidence-impact/).
 
-Workshop fees are currently $46 for two days of training, and include lunch and snacks on both days. We are able to offer workshops at this highly competitive rate because all our instructors, helpers, and Board members are volunteers and the UF Informatics Institute provides in-kind staff support for catering and financials.
+Workshop fees are currently $46 per student for two days of training, which includes lunch and snacks on both days. We are able to offer workshops at this highly competitive rate because all our instructors, helpers, and Board members are volunteers and the UF Informatics Institute provides in-kind staff support for catering and financials.
 
 The Club manages UF's annual $15,000 membership in the Carpentries organization. This membership supports the Carpentries' development of lesson materials, gives us access to one instructor training workshop per year, and helps sustain the international Carpentries organization.
 
