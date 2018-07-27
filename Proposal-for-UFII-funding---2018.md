@@ -1,5 +1,5 @@
 ## Summary
-The UF Carpentry Club offers low-cost 2-day workshops in data analysis and informatics skills for the entire UF community including students, staff, and faculty. These workshops have a demonstrated impact on improving learners' ability to analyze and manage data as well as increase confidence in programming ability.
+The UF Carpentry Club offers low-cost 2-day workshops in data analysis and informatics skills for the entire UF community including students, staff, and faculty. These workshops have a demonstrated impact on improving learners' ability to analyze and manage data as well as increase confidence in programming ability. We are seeking $3650 in August 2018 to fund the annual renewal of the Carpentries organization membership for UF.
 
 ## Budget
 Requested amount: $3750
@@ -19,6 +19,6 @@ Workshop fees are currently $46 per student for two days of training, which incl
 
 The Club manages UF's annual $15,000 membership in the Carpentries organization. This membership supports the Carpentries' development of lesson materials, gives us access to one instructor training workshop per year, and helps sustain the international Carpentries organization.
 
-We are requesting $3,750 in support from the UFII towards this annual fee. Other portions of this budget are provided by iDigBio, UFBI, and the White Lab.
+We are requesting $3,750 in support from the UFII towards this annual fee for the August 2018 - August 2019 period. Other portions of this budget are provided by iDigBio, UFBI, and the White Lab.
 
 * excluding the most recent workshop (June 25-26, 2018)
