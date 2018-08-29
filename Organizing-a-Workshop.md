@@ -1,5 +1,8 @@
 ## Contents
 
+## Pre-workshop planning
+Please come to the UF carpentry board meeting to discuss the type of workshop you wish to run (data carpentry or software carpentry). It would be best to keep 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors and room scheduling.
+
 ## Schedule a room
 
 Alethea & Flora maintain a calendar for the UFII class room (24 people). Although there is a [room registration form](https://informatics.institute.ufl.edu/2016/03/room-reservation/), they seem to respond best to direct emails especially if you have flexible dates you can describe. The UFII classroom is used a lot now so it is best to book 4 weeks or better yet, a whole semester ahead.
