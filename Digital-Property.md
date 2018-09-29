@@ -16,9 +16,16 @@ DNS is managed through the domain registrar (See Domains). The web site and the 
 
 Email forwarding for address in the `uf-carpentries.org` domain is done by the domain registrar. In their interface you can map `@uf-carpentries.org` addresses to other addresses that are actual mailboxes. Currently we have:
 
-* info@uf-carpentries.org => uf-carpentries@gmail.com
+* info@uf-carpentries.org => ufcarpentries@gmail.com
 
-There is also ufcarpentry@gmail.com which is the original contact email address. This email is forwarded to Matthew Collins' personal gmail. No one is expected to be mailing this any more so this setup will not be changed.
+The `ufcarpentries@gmail.com` Gmail account is set up and linked to Matthew Collins' personal phone and Gmail. 
+Currently all mail sent to this address is forwarded to:
+
+* ufcarpentries@gmail.com => matt@badmatt.com
+
+All people who are have mail forwarded to them also have the access make changes to this account.
+
+There is also `ufcarpentry@gmail.com` which is the original contact email address. This email is forwarded to Matthew Collins' personal gmail. No one is expected to be mailing this any more so this setup will not be changed.
 
 ## Twitter
 
