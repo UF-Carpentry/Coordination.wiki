@@ -8,11 +8,17 @@ Domains are registered under Matthew Collins' personal account with Intuitive IS
 
 ## DNS
 
-DNS is managed through the domain registrar (See Domains). 
+DNS is managed through the domain registrar (See Domains). The web site and the mail forwarding entries are the only ones needed at this point.
 
 ## Web site
 
 ## Email 
+
+Email forwarding for address in the `uf-carpentries.org` domain is done by the domain registrar. In their interface you can map `@uf-carpentries.org` addresses to other addresses that are actual mailboxes. Currently we have:
+
+* info@uf-carpentries.org => uf-carpentries@gmail.com
+
+There is also ufcarpentry@gmail.com which is the original contact email address. This email is forwarded to Matthew Collins' personal gmail. No one is expected to be mailing this any more so this setup will not be changed.
 
 ## Twitter
 
