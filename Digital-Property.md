@@ -8,6 +8,10 @@ Domains are registered under Matthew Collins' personal account with Intuitive IS
 
 ## DNS
 
+DNS is managed through the domain registrar (See Domains). 
+
+## Web site
+
 ## Email 
 
 ## Twitter
