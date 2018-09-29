@@ -31,4 +31,16 @@ There is also `ufcarpentry@gmail.com` which is the original contact email addres
 
 ## Github
 
+The Github organization UF-Carpentry is owned by several members of the board, chosen loosely based on tenure and prior activity:
+
+* Hao Ye
+* Matthew Collins
+* Simon Picardi
+
+At least 3, preferably more people should be owners so someone can always be available to adjust the membership as needed. This is the main ability of owners. Owners and make other people owners.
+
+Members of the organization can create, delete, and push to all repositories. Keep this in mind as we have a private repository that contains workshop participant data. Membership in the Github org should be limited to members of the club board and similar trusted parties. If membership in the org is expanded, we should disable default write access for members and switch to using teams more.
+
+There is a board team that should be kept accurate although since the default permissions are write, there will be no noticeable effect of it being wrong.
+
 ## Google Drive
