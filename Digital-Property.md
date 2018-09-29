@@ -44,3 +44,18 @@ Members of the organization can create, delete, and push to all repositories. Ke
 There is a board team that should be kept accurate although since the default permissions are write, there will be no noticeable effect of it being wrong.
 
 ## Google Drive
+
+There is a Google drive folder that contains administrative data such as folders for registration lists and notes from most workshops, links to survey results, photos, budgets, etc.
+
+Currently the following people have access to it:
+
+* Matthew Collins
+* Shawn Taylor
+* Miao Sun
+* Justin Millar
+* Dan Maxwell
+* Joe Andreoli
+* Deb Paul
+* François Michonneau
+* Gaurav Viadya
+* Kristina Reimer
