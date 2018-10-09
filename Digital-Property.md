@@ -12,6 +12,15 @@ DNS is managed through the domain registrar (See Domains). The web site and the 
 
 ## Web site
 
+The web site files are found in the [website repo](https://github.com/uf-carpentry/website). The files are a mixture of markdown, liquid, and html that are then processed through Jekyll (a static site generator) and the "minimal-mistakes" theme to create the final site. This processing is all handled by netlify (a cloud service) through Hao Ye's account.
+
+It works something like this:
+
+1. repo files are changed
+2. the github repo notifies Netlify that a change occurred
+3. Netlify grabs the files and builds the site
+4. The site is served to uf-carpentries.netlify.com, and to aliases, like uf-carpentries.org
+
 ## Email 
 
 Email forwarding for address in the `uf-carpentries.org` domain is done by the domain registrar. In their interface you can map `@uf-carpentries.org` addresses to other addresses that are actual mailboxes. Currently we have:
@@ -29,6 +38,12 @@ There is also `ufcarpentry@gmail.com` which is the original contact email addres
 
 ## Twitter
 
+The twitter account is "@UFCarpentries" and is handled by Kristina Riemer. Access to the account through tweetdeck can be enabled remotely, but other forms of access will require the password from Kristina.
+
+Currently the following people have access:
+Kristina Riemer
+Hao Ye
+
 ## Github
 
 The Github organization UF-Carpentry is owned by several members of the board, chosen loosely based on tenure and prior activity:
@@ -37,9 +52,9 @@ The Github organization UF-Carpentry is owned by several members of the board, c
 * Matthew Collins
 * Simon Picardi
 
-At least 3, preferably more people should be owners so someone can always be available to adjust the membership as needed. This is the main ability of owners. Owners and make other people owners.
+At least 3, preferably more people should be owners so someone can always be available to adjust the membership as needed. The main ability of owners is to change membership in the organization (i.e. make other people owners) and to change permissions on repos.
 
-Members of the organization can create, delete, and push to all repositories. Keep this in mind as we have a private repository that contains workshop participant data. Membership in the Github org should be limited to members of the club board and similar trusted parties. If membership in the org is expanded, we should disable default write access for members and switch to using teams more.
+Members of the organization can create new repositories and push to all existing repositories. Keep this in mind as we have a private repository that contains workshop participant data. Membership in the Github org should be limited to members of the club board and similar trusted parties. If membership in the org is expanded, we should disable default write access for members and switch to using teams more.
 
 There is a board team that should be kept accurate although since the default permissions are write, there will be no noticeable effect of it being wrong.
 
