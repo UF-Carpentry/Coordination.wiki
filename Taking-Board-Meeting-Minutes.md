@@ -13,5 +13,7 @@ Each minutes file has to have a header with a certain format. This is best done 
 
 The rest of the minutes file is written in markdown, which enables formatting that works well when rendered to the final web page, or in plain text. Here is a guide on [markdown syntax](https://www.markdownguide.org/basic-syntax/).
 
+There is no specified format, but I strongly recommend following the existing files for consistency with a section for **Attendees**, **Agenda**, **Notes**, and **Action Items**.
+
 ## Debugging
 If minutes do not show up immediately, then there is likely an issue with the formatting of the header. Check that the punctuation, etc. is correct (an easy way is to look at an older minutes file that works).
