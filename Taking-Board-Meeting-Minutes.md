@@ -1,6 +1,6 @@
+## Minutes Location
 Minutes for board meetings are made public on [website](https://www.uf-carpentries.org/minutes/).
 
-## Minutes Website
 The [repo for the website](https://github.com/UF-Carpentry/website) has a folder, `_minutes`. Each file in this page is eventually rendered into a minutes page on the final website.
 
 ## Adding New Minutes
