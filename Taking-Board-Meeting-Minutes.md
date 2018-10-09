@@ -6,7 +6,7 @@ The [repo for the website](https://github.com/UF-Carpentry/website) has a folder
 ## Adding New Minutes
 Website updates happen automatically with updates to the repo.
 
-You can add new minutes files using the github workflow of your choice (text editor + git), or by editing the markdown files as plain text directly from Github. To help organize files, please follow the existing filename convention, "Board-YYYY-MM-DD.md", which will make the files sort chronologically by default.
+You can add new minutes files using the github workflow of your choice (text editor + git), or by editing the markdown files as plain text directly from Github. To help organize files, please follow the existing filename convention, `Board-YYYY-MM-DD.md`, which will make the files sort chronologically by default.
 
 ## Minutes File Format
 Each minutes file has to have a header with a certain format. This is best done by copying the header from a previous minutes file and modifying the `title`, `date`, and `excerpt` fields.
