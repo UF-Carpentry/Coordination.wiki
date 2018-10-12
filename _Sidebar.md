@@ -9,3 +9,4 @@
 
 **Board positions**
 * [Taking Minutes](Taking-Board-Meeting-Minutes)
+* [Chair responsibilities and guidelines](Chair-responsibilities-and-guidelines)
