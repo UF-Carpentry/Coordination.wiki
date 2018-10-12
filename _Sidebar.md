@@ -6,4 +6,6 @@
 * [Workshop FAQ](Workshop-FAQ)
 * [New board member](New-Board)
 * [Digital Property](Digital-Property)
+
+**Board positions**
 * [Taking Minutes](Taking-Board-Meeting-Minutes)
