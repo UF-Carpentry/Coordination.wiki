@@ -44,6 +44,6 @@ Agenda:
 Meeting minutes will be posted at https://www.uf-carpentry.org/minutes/
  
 Thanks,
-Brian
+[NAME]
 ```
 
