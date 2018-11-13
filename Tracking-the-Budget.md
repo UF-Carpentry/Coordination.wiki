@@ -1,6 +1,6 @@
 ## Accounts
 
-The UFII manages accounts for the Carpentries club. There is one account created each year. Alethea manages the withdrawals and transfers.
+The UFII manages accounts for the Carpentries club. There is one account created each year. Alethea manages the withdrawals and transfers. UF has a 14% assessment on the value of all transactions (not on balances) assessed once per year. Alethea tries to keep this in her budget projections but it will need to be planned for as it is a one-time lump that occurs every year.
 
 ## Statements
 
