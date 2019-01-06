@@ -1,1 +1,0 @@
-Please see the new [events page](http://www.uf-carpentry.org/events/) for past events.
