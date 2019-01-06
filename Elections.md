@@ -1,1 +1,0 @@
-Please see new [elections page](https://www.uf-carpentry.org/elections/)
