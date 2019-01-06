@@ -1,1 +1,0 @@
-Please see new site [charter](https://www.uf-carpentry.org/charter/)
