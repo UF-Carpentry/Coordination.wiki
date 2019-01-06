@@ -10,3 +10,4 @@ If you end up at a dead link here, the content has probably been moved permanent
 * See the [community page](https://www.uf-carpentries.org/about/community) for teaching opportunities.
 * See the [elections page](https://www.uf-carpentries.org/elections/) for information about board elections.
 * See the [club charter](https://www.uf-carpentry.org/charter/) for information about how we operate.
+* See the description of [travel awards page](https://www.uf-carpentry.org/awards/) for info on how we give back to our volunteer instructors.
