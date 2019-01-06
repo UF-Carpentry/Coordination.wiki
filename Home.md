@@ -6,6 +6,6 @@ This wiki contains internal (but still public) documentation on how the club ope
 
 If you end up at a dead link here, the content has probably been moved permanently to our [website](https://www.uf-carpentries.org/).
 
-* See the [events page](https://www.uf-carpentries.org/events/) for upcoming events.
+* See the [events page](https://www.uf-carpentries.org/events/) for both past and upcoming events.
 
 * See the [community page](https://www.uf-carpentries.org/about/community) for teaching opportunities.
