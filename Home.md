@@ -9,3 +9,5 @@ If you end up at a dead link here, the content has probably been moved permanent
 * See the [events page](https://www.uf-carpentries.org/events/) for both past and upcoming events.
 
 * See the [community page](https://www.uf-carpentries.org/about/community) for teaching opportunities.
+
+* See the [elections page](https://www.uf-carpentries.org/elections/) for information about board elections.
