@@ -1,1 +1,0 @@
-Please see new site [travel awards](https://www.uf-carpentry.org/awards/)
