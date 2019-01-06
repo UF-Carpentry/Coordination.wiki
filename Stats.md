@@ -1,1 +1,0 @@
-Please see new site [stats](https://www.uf-carpentry.org/stats/)
