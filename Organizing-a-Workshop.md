@@ -1,4 +1,16 @@
 ## Contents
+- [ ] planning
+- [ ] room logistics
+- [ ] registration
+- [ ] organize instructors
+- [ ] setup workshop site, contact the Carpentries
+- [ ] add event to UF-Carpentries website
+- [ ] waitlist and priority enrollment
+- [ ] general announcement
+- [ ] participants list
+- [ ] pre- and post- surveys
+- [ ] update data
+- [ ] workshop certificates
 
 ## Pre-workshop planning
 Please come to the UF carpentry board meeting to discuss the type of workshop you wish to run (data carpentry or software carpentry). It would be best to keep 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors and room scheduling.
@@ -14,6 +26,10 @@ http://guides.uflib.ufl.edu/collaboration/L136
 https://ufl.qualtrics.com/jfe/form/SV_eeT62ZFo4IqUf2J
 
 [Reitz Union (free for departments)](https://www.union.ufl.edu/eventservices)
+
+## Catering
+
+Alethea and Flora do all the catering now. They will also look at the registration to see the vegetarian/vegan splits and order appropriately.
 
 ## Registration page
 
@@ -59,10 +75,6 @@ I’ve started maintaining a list of people who have asked about the next worksh
 
 
 Flora has been sending out ads to the UFII email list. Ask to proof her copy though since the Software vs Data Carpentry distinction isn’t clear to her and sometimes the details about what will be taught is wrong/different from last time.
-
-## Catering
-
-Alethea and Flora do all the catering now. They will also look at the registration to see the vegetarian/vegan splits and order appropriately.
 
 ## Registration list
 
@@ -118,10 +130,9 @@ The morning after the workshop I send something like this BCC'ed to everyone who
 >
 > Thank you again and we hope you enjoy continuing to learn.
 
-
 ## List of participants to Carpentries
 
-The Carpenties need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.
+The Carpentries need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.
 
 ## Update our data
 
