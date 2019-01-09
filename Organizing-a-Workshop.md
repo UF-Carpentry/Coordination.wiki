@@ -130,13 +130,11 @@ The morning after the workshop I send something like this BCC'ed to everyone who
 >
 > Thank you again and we hope you enjoy continuing to learn.
 
-## List of participants to Carpentries
-
-The Carpentries need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.
-
-## Update our data
+## Update our participant data, and that of the Carpentries
 
 The list of participants and instructors also needs to be merged with our data in the workshop-data repository. Once done, run the graph update scripts in the Coordination repository to update the graphs on the web site.
+
+The Carpentries need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.
 
 ## Workshop certificates
 
