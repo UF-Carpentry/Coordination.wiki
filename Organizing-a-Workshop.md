@@ -1,16 +1,16 @@
 ## Contents
-- [ ] planning
-- [ ] room logistics
-- [ ] registration
-- [ ] organize instructors
-- [ ] setup workshop site, contact the Carpentries
-- [ ] add event to UF-Carpentries website
-- [ ] waitlist and priority enrollment
-- [ ] general announcement
-- [ ] participants list
-- [ ] pre- and post- surveys
-- [ ] update data
-- [ ] workshop certificates
+- [ ] [planning](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#pre-workshop-planning)
+- [ ] [room logistics](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#schedule-a-room)
+- [ ] [registration](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#registration-page)
+- [ ] [organize instructors](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#call-for-instructors)
+- [ ] [setup workshop site, contact the Carpentries](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#workshop-website-and-notify-the-carpentries)
+- [ ] [add event to UF-Carpentries website]()
+- [ ] [waitlist and priority enrollment]()
+- [ ] [general announcement](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#advertise-on-ufii-and-other-places)
+- [ ] [participants list](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#registration-list)
+- [ ] [pre-](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#pre-workshop-survey-reminder-email) and [post- surveys](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#post-workshop-survey-reminder-email)
+- [ ] [update data and carpentries](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#update-our-participant-data-and-that-of-the-carpentries)
+- [ ] [workshop certificates](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#workshop-certificates)
 
 ## Pre-workshop planning
 Please come to the UF carpentry board meeting to discuss the type of workshop you wish to run (data carpentry or software carpentry). It would be best to keep 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors and room scheduling.
