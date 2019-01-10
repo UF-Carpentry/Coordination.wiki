@@ -4,7 +4,7 @@
 - [ ] [registration](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#registration-page)
 - [ ] [organize instructors](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#call-for-instructors)
 - [ ] [setup workshop site, contact the Carpentries](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#workshop-website-and-notify-the-carpentries)
-- [ ] [add event to UF-Carpentries website]()
+- [ ] [add event to UF-Carpentries website](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#adding-the-event-to-the-uf-carpentries-website)
 - [ ] [waitlist and priority enrollment]()
 - [ ] [general announcement](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#advertise-on-ufii-and-other-places)
 - [ ] [participants list](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#registration-list)
