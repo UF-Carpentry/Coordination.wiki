@@ -53,6 +53,11 @@ The workshop web site is what provides the information to the Carpentries for tr
 
 Someone from the Carpentries will email you the survey result links. That's how you'll know that your workshop will be listed in the surveys' drop downs. The survey results are confidential so do not share the links outside the Carpentries organizations.
 
+## Adding the event to the UF Carpentries website
+All board members should have write access to the [website repo](https://github.com/UF-Carpentry/website). Within the main folder, there is an `_events` folder that contains markdown files describing each event. The website doesn't actually use the content section of the files for anything, so it suffices to copy over the header from a previous event and make modifications.
+
+Be sure to edit the information in the fields for "title", "start" and "end" times, "location", "website", and "topics". Once a new markdown file has been committed to the repo, the website will build automatically, and you should see the workshop appear on the [events](https://www.uf-carpentries.org/events/) page, as well as in the sidebar under "Next Event", if it is the forthcoming event. (If it doesn't show up there, you may need to correct the date and time info in the event's markdown file.)
+
 ## Pre-announce to waitlist
 
 I’ve started maintaining a list of people who have asked about the next workshop in the “Next” shared folder on the Google Drive. Ask Alethea and Flora if they have anyone who has contacted them as well. I’ve sent out a special email (BCC’ed) to these people the day before announcing the workshop to everyone else to give them a chance to sign up first. A sample email:
