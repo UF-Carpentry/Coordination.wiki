@@ -58,9 +58,21 @@ All board members should have write access to the [website repo](https://github.
 
 Be sure to edit the information in the fields for "title", "start" and "end" times, "location", "website", and "topics". Once a new markdown file has been committed to the repo, the website will build automatically, and you should see the workshop appear on the [events](https://www.uf-carpentries.org/events/) page, as well as in the sidebar under "Next Event", if it is the forthcoming event. (If it doesn't show up there, you may need to correct the date and time info in the event's markdown file.)
 
-## Pre-announce to waitlist
+## Waitlist and Priority Registration
 
-I’ve started maintaining a list of people who have asked about the next workshop in the “Next” shared folder on the Google Drive. Ask Alethea and Flora if they have anyone who has contacted them as well. I’ve sent out a special email (BCC’ed) to these people the day before announcing the workshop to everyone else to give them a chance to sign up first. A sample email:
+As decided by the Board on [2019, January 8](https://www.uf-carpentries.org/minutes/board-2019-01-08/), we are following this procedure for reserved seats for our fiscal sponsors:
+* No more than 50% of the seats at any workshop should be reserved seats.
+* 4 weeks before the workshop, we will ask all entities with reserved seats to submit names of potential participants. 3 weeks before the workshop, we handle wait list sign ups (i.e., leftover names from the most recent workshop), and 2 weeks before the workshop, we open all remaining seats for general sign up.
+* If the total number of participants exceeds the number of available reserved seats for the workshop, the number of participants will be reduced as follows:
+  1. Randomly select an entity _E_ from among the entities with the least number of prior selections.
+  2. Randomly choose a participant from _E_ to remove from the workshop.
+  3. Go to step 1 until the number of remaining participants equals the number of available reservations.
+
+### Waitlist
+
+* The board will maintain a list of people who inquire about the next workshop. (Also ask Alethea and Flora if anyone has contacted them).
+* Send out an email (BCC'd) to these people the day before announcing the workshop to everyone else.
+* A sample email:
 
 > Hello!
 >
@@ -74,10 +86,7 @@ I’ve started maintaining a list of people who have asked about the next worksh
 >
 > We hope you can make it!
 
-
 ## Advertise on UFII and other places
-
-
 
 Flora has been sending out ads to the UFII email list. Ask to proof her copy though since the Software vs Data Carpentry distinction isn’t clear to her and sometimes the details about what will be taught is wrong/different from last time.
 
