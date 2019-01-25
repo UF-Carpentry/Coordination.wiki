@@ -9,7 +9,7 @@ More detailed information for each of these items follows.
 
 ## Meeting room reservations
 
-Meetings are usually held in the UFII conference room.  To reserve the room, contact Flora Marynak (flora.marynak@ufl.edu).  She can set up a recurring reservation for an entire semester.
+Meetings are usually held in the UFII conference room.  To reserve the room, contact Flora Marynak (flora.marynak@ufl.edu).  She can set up a recurring reservation for an entire semester. Our current reservation is for all Tuesday evenings, from 3:30pm to 5pm, booked through to the end of the calendar year in December 2019.
 
 ## Videoconferencing
 
