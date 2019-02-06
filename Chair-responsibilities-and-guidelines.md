@@ -19,7 +19,7 @@ You have multiple options for videoconferencing technology (e.g., Skype, Google 
 
 ## Preparing the meeting agenda
 
-Approximately 1 week before the next meeting, prepare a draft agenda and send an email to all board members asking for additional agenda items or other agenda changes.
+Approximately 1 week before the next meeting, prepare a draft agenda and send an email to all board members asking for additional agenda items or other agenda changes. A handy way to do this is by opening an issue in Coordination repository (see for example [#76](https://github.com/UF-Carpentry/Coordination/issues/76) or [#78](https://github.com/UF-Carpentry/Coordination/issues/78)).
 
 ## Announcing the meeting
 
