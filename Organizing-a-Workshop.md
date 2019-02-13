@@ -45,6 +45,8 @@ The [informatics-teaching-l@lists.ufl.edu](https://lists.ufl.edu/cgi-bin/wa?A0=I
 
 We like to aim for 3-5 people in the room at any single time during the workshop. That translates to 2 helpers + the instructor at a minimum for each section of the workshop. There is usually a lot of demand to teach workshops, so it can be common to have 4 instructors (1 for each half-day). The same can occur with helpers, so be sure to coordinate timing and material appropriateness.
 
+## Coordinate discussion of the curriculum with instructors
+
 ## Workshop page and notify the Carpentries
 
 Setting up a workshop page has its own page of [instructions](Workshop-web-sites).
@@ -98,7 +100,7 @@ Aletha and Flora can send two kinds of reports about the registered attendees. A
 First_Name
 Last_Name
 Email
-Affiliation
+Affiliation (Student, Undergraduate, Graduate, Staff, Outside, Post-Doc, Faculty)
 Department
 Attended_1
 Attended_2
