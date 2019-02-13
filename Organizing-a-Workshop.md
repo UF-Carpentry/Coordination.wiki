@@ -39,13 +39,13 @@ They will need to know what to title the event ("Data Carpentry", "Software Carp
 
 They will give you a link to the registration form that is fully active so **do not share unless you are ready for people to begin registration**. Let Flora and Alethea know what date the registration should become public so they can include it in their announcements.
 
-## Call for instructors
+## Organize Helpers and Instructors
 
 The [informatics-teaching-l@lists.ufl.edu](https://lists.ufl.edu/cgi-bin/wa?A0=INFORMATICS-TEACHING-L) is the best place to look for instructors. The Carpentries also maintains an [instructor list](https://carpentries.org/instructors/), but there are usually many local folks who are interested just on the informatics-teaching mailing list.
 
 We like to aim for 3-5 people in the room at any single time during the workshop. That translates to 2 helpers + the instructor at a minimum for each section of the workshop. There is usually a lot of demand to teach workshops, so it can be common to have 4 instructors (1 for each half-day). The same can occur with helpers, so be sure to coordinate timing and material appropriateness.
 
-## Coordinate discussion of the curriculum with instructors
+Be sure to coordinate a meeting of the instructors to review any questions about the curriculum and what they are planning to cover or not cover.
 
 ## Workshop page and notify the Carpentries
 
