@@ -41,20 +41,20 @@ They will give you a link to the registration form that is fully active so **do 
 
 ## Call for instructors
 
-The [informatics-teaching-l@lists.ufl.edu](https://lists.ufl.edu/cgi-bin/wa?A0=INFORMATICS-TEACHING-L) is the best place to look for instructors. You can also look at the Software Carpentry [Our Team](https://software-carpentry.org/team/) to see if anyone new pops up but this page has not been maintained a while.
+The [informatics-teaching-l@lists.ufl.edu](https://lists.ufl.edu/cgi-bin/wa?A0=INFORMATICS-TEACHING-L) is the best place to look for instructors. The Carpentries also maintains an [instructor list](https://carpentries.org/instructors/), but there are usually many local folks who are interested just on the informatics-teaching mailing list.
 
-Need ideally 6 people to respond, 4 instructors and 2 helpers. Often people filter in and out depending on meetings etc so there will usually be 3-5 people in the room at any time.
+We like to aim for 3-5 people in the room at any single time during the workshop. That translates to 2 helpers + the instructor at a minimum for each section of the workshop. There is usually a lot of demand to teach workshops, so it can be common to have 4 instructors (1 for each half-day). The same can occur with helpers, so be sure to coordinate timing and material appropriateness.
 
 ## Workshop page and notify the Carpentries
 
 Setting up a workshop page has its own page of [instructions](Workshop-web-sites).
 
-The workshop web site is what provides the information to the Carpentries for tracking and documenting workshops so it should be set up before notifying them of the workshop to minimize emails. When it's up, use the request a workshop form for [Software](https://software-carpentry.org/workshops/request/) or [Data](https://amy.software-carpentry.org/forms/dc/request_selforganized/) Carpentry. In the notes, make sure it's clear that this is a self-organized workshop and we have instructors and include a link to the workshop web site. Ask for links to the pre and post survey results to be mailed to you.
+The workshop web site is what provides the information to the Carpentries for tracking and documenting workshops so it should be set up before notifying them of the workshop to minimize emails. When it's up, use the request a workshop form for [Software](https://software-carpentry.org/workshops/request/) or [Data](https://amy.software-carpentry.org/forms/dc/request_selforganized/) Carpentry. In the notes, make sure it's clear that this is a self-organized workshop and we have instructors and include a link to the workshop web site. Ask for links to the pre- and post-survey results to be mailed to you.
 
 Someone from the Carpentries will email you the survey result links. That's how you'll know that your workshop will be listed in the surveys' drop downs. The survey results are confidential so do not share the links outside the Carpentries organizations.
 
 ## Adding the event to the UF Carpentries website
-All board members should have write access to the [website repo](https://github.com/UF-Carpentry/website). Within the main folder, there is an `_events` folder that contains markdown files describing each event. The website doesn't actually use the content section of the files for anything, so it suffices to copy over the header from a previous event and make modifications.
+All board members should have write access to the [website repo](https://github.com/UF-Carpentry/website). Within the main folder, there is an `_events` folder that contains markdown files describing each event. The website doesn't actually use the content section of the files, so it suffices to copy over the header from a previous event and make modifications.
 
 Be sure to edit the information in the fields for "title", "start" and "end" times, "location", "website", and "topics". Once a new markdown file has been committed to the repo, the website will build automatically, and you should see the workshop appear on the [events](https://www.uf-carpentries.org/events/) page, as well as in the sidebar under "Next Event", if it is the forthcoming event. (If it doesn't show up there, you may need to correct the date and time info in the event's markdown file.)
 
@@ -71,7 +71,7 @@ As decided by the Board on [2019, January 8](https://www.uf-carpentries.org/minu
 ### Waitlist
 
 * The board will maintain a list of people who inquire about the next workshop. (Also ask Alethea and Flora if anyone has contacted them).
-* Send out an email (BCC'd) to these people the day before announcing the workshop to everyone else.
+* Send out an email (BCC'd) the day before general announcement of the workshop.
 * A sample email:
 
 > Hello!
