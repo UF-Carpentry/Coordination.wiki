@@ -13,11 +13,11 @@
 - [ ] [workshop certificates](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#workshop-certificates)
 
 ## Pre-workshop planning
-Please come to the UF carpentry board meeting to discuss the type of workshop you wish to run (data carpentry or software carpentry). It would be best to keep 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors and room scheduling.
+Please come to the UF carpentry board meeting to discuss the curriculum of the workshop you wish to run (data carpentry/software carpentry, what lessons?). It would be best to budget in 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors, and room scheduling.
 
 ## Schedule a room
 
-Alethea & Flora maintain a calendar for the UFII class room (24 people). Although there is a [room registration form](https://informatics.institute.ufl.edu/2016/03/room-reservation/), they seem to respond best to direct emails especially if you have flexible dates you can describe. The UFII classroom is used a lot now so it is best to book 4 weeks or better yet, a whole semester ahead.
+Alethea & Flora maintain a calendar for the UFII class room (24 people). There is an official [room request form](https://informatics.institute.ufl.edu/2016/03/room-reservation/), but contacting Alethea and Flora directly by email is best. You can send them a list of flexible dates, or ask for viewing access to the google calendar (though note they will also be able to let you know about which bookings are immovable, and which ones they may be able to ask the reservation-holder about relinquishing). *The UFII classroom is used a lot now so it is best to book 4 weeks or better yet, a whole semester ahead.*
 
 Other options include Marston Science Library L136 (28 people) but this is a tiled display wall and not very good for presentations, and Marston L308 (22 people) which has a clustered table style setup. Contact [Dan Maxwell](mailto:danielmaxwell@ufl.edu) to schedule these rooms or you can try these links for L136:
 
@@ -29,15 +29,15 @@ https://ufl.qualtrics.com/jfe/form/SV_eeT62ZFo4IqUf2J
 
 ## Catering
 
-Alethea and Flora do all the catering now. They will also look at the registration to see the vegetarian/vegan splits and order appropriately.
+Alethea and Flora do all the catering now. They will also look at the registration to see the vegetarian/vegan splits and order appropriately. Be sure to contact the helpers and instructors about dietary restrictions, since they won't go through the normal registration process.
 
 ## Registration page
 
-Alethea & Flora work with the [UF Conference Department](http://conferences.dce.ufl.edu/) to set up the registration page and it takes them 2 weeks to do it so it’s good to get it started, preferably right when you're scheduling the room.
+Alethea & Flora work with the [UF Conference Department](http://conferences.dce.ufl.edu/) to set up the registration page and it takes them 2 weeks to do it so it’s good to get it started early.
 
 They will need to know what to title the event ("Data Carpentry", "Software Carpentry", etc.), what to cap registration at (see room sizes above), and how much to charge. Currently we are charging $46. $30 is our break even price on catering and the conference site charges a few dollars in credit card fees so $46 is the most we can charge and stay under $50 total. 
 
-They will give you a link to the registration form that is fully active so you need to not make it available to people to register with until you're read. Let Flora and Alethea know what date the registration should become public so they can include it in their announcements.
+They will give you a link to the registration form that is fully active so **do not share unless you are ready for people to begin registration**. Let Flora and Alethea know what date the registration should become public so they can include it in their announcements.
 
 ## Call for instructors
 
