@@ -2,7 +2,7 @@
 - [ ] [planning](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#pre-workshop-planning)
 - [ ] [room logistics](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#schedule-a-room)
 - [ ] [registration](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#registration-page)
-- [ ] [organize instructors](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#call-for-instructors)
+- [ ] [organize instructors](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#organize-helpers-and-instructors)
 - [ ] [setup workshop site, contact the Carpentries](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#workshop-page-and-notify-the-carpentries)
 - [ ] [add event to UF-Carpentries website](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#adding-the-event-to-the-uf-carpentries-website)
 - [ ] [waitlist and priority enrollment](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#waitlist-and-priority-registration)
