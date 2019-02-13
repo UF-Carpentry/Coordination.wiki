@@ -12,6 +12,8 @@
 - [ ] [update data and carpentries](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#update-our-participant-data-and-that-of-the-carpentries)
 - [ ] [workshop certificates](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#workshop-certificates)
 
+# Pre-Workshop
+
 ## Pre-workshop planning
 Please come to the UF carpentry board meeting to discuss the curriculum of the workshop you wish to run (data carpentry/software carpentry, what lessons?). It would be best to budget in 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors, and room scheduling.
 
@@ -125,6 +127,9 @@ This registrants list gets merged with the master list and forms the basis for o
 >
 >\<workshop web site\>
 
+# During-Workshop
+
+# Post-Workshop
 
 ## Post workshop Survey reminder email
 
