@@ -154,4 +154,4 @@ The Carpentries need to keep a list of participants for their records. Emailing 
 
 ## Workshop certificates
 
-Work in progress.
+As of 2019-02-13, the Carpentries is working on a new system for certificates. For now. send a list of names and associated emails to Francois Michonneau to produce certificates.
