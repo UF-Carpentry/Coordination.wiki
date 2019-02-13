@@ -119,11 +119,11 @@ This registrants list gets merged with the master list and forms the basis for o
 >
 >Before you come to the workshop, please take a few minutes to fill out our pre-workshop survey. This information is used by us and by the Carpentry organization to help us improve and it is vital to our being able to demonstrate our value to the institutions who support us:
 >
-><workshop pre sruvey link>
+> \<workshop pre survey link\>
 >
 >If you have any questions between now and the workshop, please feel free to email us. Thank you and we'll see you there!
 >
->[1] <workshop web site>
+>\<workshop web site\>
 
 
 ## Post workshop Survey reminder email
@@ -132,17 +132,15 @@ The morning after the workshop I send something like this BCC'ed to everyone who
 
 >Thank you for coming to Software Carpentry this week. We hope that you enjoyed the workshop and learned a lot about shell, R, git, and SQL. 
 >
-> If you have not done so already, please complete the post-workshop survey. This survey is shared with the international Carpentries organization and helps both them and us improve our workshops and demonstrate our value:
+> If you have not done so already, please complete the post-workshop survey. This survey is shared with the Carpentries organization and helps both them and us improve our workshops and demonstrate our value:
 >
-> <post workshop survey>
+> \<post workshop survey\>
 >
-> The workshop web site contains links to the lessons we used. We encourage you to spend time on your own reviewing them to cement what you learned. The lessons also include more material than we covered and are written in a narrative style so they are a good next step even if you feel comfortable with what was presented in the workshop. At the bottom of the Etherpad, you can find links to the workshop site and all the other resources at UF that were on the final wrap-up slide:
+> The etherpad contains links to the workshop website and lessons, in addition to other resources and groups at UF. We encourage you to spend time on your own reviewing the lessons to cement what you learned, and continue to learn and practice your informatics skills.
 >
-> <etherpad>
+> \<etherpad\>
 >
-> The UF Carpentry club is always looking for people who are interested in making these workshops happen: helpers, instructors, and supporters. Please consider joining our listserve linked at the bottom of the Etherpad to keep up with our activities and opportunities to participate.
->
-> If you would like a certificate of participation, please send me an email with your name as you would like it to appear and I'll email you a PDF in a few days.
+> The UF Carpentiesy club is always looking for people who are interested in making these workshops happen: helpers, instructors, and supporters. Please consider joining our listserve linked at the bottom of the etherpad to keep up with our activities and opportunities to participate.
 >
 > Thank you again and we hope you enjoy continuing to learn.
 
