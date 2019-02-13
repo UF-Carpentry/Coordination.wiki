@@ -130,6 +130,12 @@ This registrants list gets merged with the master list and forms the basis for o
 
 # During-Workshop
 
+## Tips during a workshop
+* setup - There is a cardboard box labeled "Data Carpentry" that is in a steel cabinet in one of the back offices at UFII. This has some stationary for us to use (nametags, post-its, index cards, markers). We can also use stationary from the room next door. (Be sure to let Flora know if you use the last of something - bring her the box so that she can order more.)
+* 
+
+
+
 # Post-Workshop
 
 ## Post workshop Survey reminder email
