@@ -10,7 +10,8 @@
 - [ ] [general announcement](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#advertise-on-ufii-and-other-places)
 - [ ] [participants list](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#registration-list)
 - [ ] [pre-](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#pre-workshop-survey-reminder-email) and [post- surveys](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#post-workshop-survey-reminder-email)
-- [ ] [update data and carpentries](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#update-our-participant-data-and-that-of-the-carpentries)
+- [ ] [update participant data](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#update-our-participant-data)
+- [ ] [send participant data to Carpentries](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#send-participant-data-to-the-carpentries)
 - [ ] [workshop certificates](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#workshop-certificates)
 
 # Pre-Workshop
