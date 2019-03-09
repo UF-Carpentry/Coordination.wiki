@@ -16,7 +16,7 @@
 # Pre-Workshop
 
 ## Pre-workshop planning
-Please come to the UF carpentry board meeting to discuss the curriculum of the workshop you wish to run (data carpentry/software carpentry, what lessons?). It would be best to budget in 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors, and room scheduling.
+Please come to the UF carpentry board meeting to discuss the curriculum of the workshop you wish to run (data carpentry/software carpentry, what lessons?). It would be best to budget at least 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors, and room scheduling.
 
 ## Schedule a room
 
@@ -152,15 +152,21 @@ The morning after the workshop I send something like this BCC'ed to everyone who
 >
 > \<etherpad\>
 >
-> The UF Carpentiesy club is always looking for people who are interested in making these workshops happen: helpers, instructors, and supporters. Please consider joining our listserve linked at the bottom of the etherpad to keep up with our activities and opportunities to participate.
+> The UF Carpenties club is always looking for people who are interested in making these workshops happen: helpers, instructors, and supporters. Please consider joining our listserve linked at the bottom of the etherpad to keep up with our activities and opportunities to participate.
 >
 > Thank you again and we hope you enjoy continuing to learn.
 
-## Update our participant data, and that of the Carpentries
+## Update our participant data
 
-The list of participants and instructors also needs to be merged with our data in the workshop-data repository. Once done, run the graph update scripts in the Coordination repository to update the graphs on the web site.
+The list of participants and instructors needs to be updated. These are currently spreadsheets in the top-level Google shared folder. You may need to look up participants' departmental affiliations to ensure as complete a record as possible.
 
-The Carpentries need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.
+To update the workshop stats, export a csv of the participants list, and replace the existing file in the website-stats hidden repo (under analysis/data). This will trigger the scripts to update the figures automatically.
+
+Update the data in the sponsor info (`2018-2019 sponsors`) with the names of attendees who used priority registration slots.
+
+## Send participant data to The Carpentries
+
+*The Carpentries need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.*
 
 ## Workshop certificates
 
