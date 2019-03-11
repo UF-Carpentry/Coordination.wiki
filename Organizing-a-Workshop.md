@@ -167,6 +167,8 @@ Update the data in the sponsor info (`2018-2019 sponsors`) with the names of att
 
 ## Send participant data to The Carpentries
 
+** (2019-03-11) The Carpentries is currently updating their systems and don't want this information at this time.**
+
 *The Carpentries need to keep a list of participants for their records. Emailing them a CSV of the participants Google doc is sufficient. Either to team@carpentries.org or to SherAaron Hurt sheraaron@carpentries.org directly.*
 
 ## Workshop certificates
