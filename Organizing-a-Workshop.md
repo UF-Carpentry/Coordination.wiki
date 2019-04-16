@@ -96,6 +96,8 @@ As decided by the Board on [2019, January 8](https://www.uf-carpentries.org/minu
 
 Flora has been sending out ads to the UFII email list. Ask to proof her copy though since the Software vs Data Carpentry distinction isn’t clear to her and sometimes the details about what will be taught is wrong/different from last time.
 
+Be clear in the announcements that participants should bring their own computers, have admin access, and have installed the appropriate software before showing up on the first morning. (since some folks may click through to registration without checking out the workshop website)
+
 ## Registration list
 
 Aletha and Flora can send two kinds of reports about the registered attendees. Ask for the one that includes emails. I've then been manually copying and pasting information from the report into a Registrants Google doc in the workshop's Google drive folder. Include the following columns, using Google searches to complete affiliation and department if needed:
