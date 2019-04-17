@@ -17,7 +17,7 @@
 # Pre-Workshop
 
 ## Pre-workshop planning
-Please come to the UF carpentry board meeting to discuss the curriculum of the workshop you wish to run (data carpentry/software carpentry, what lessons?). It would be best to budget at least 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors, and room scheduling.
+Please come to the UF carpentry board meeting to discuss the curriculum of the workshop you wish to run (data carpentry/software carpentry, what lessons?). It would be best to budget at least 6-8 weeks of planning prior to a workshop to have enough time for advertising, call for instructors, and room scheduling. This is particularly important for instructor training, which should be earlier in the semester so that more potential students have free time before exams.
 
 ## Schedule a room
 
@@ -30,6 +30,8 @@ http://guides.uflib.ufl.edu/collaboration/L136
 https://ufl.qualtrics.com/jfe/form/SV_eeT62ZFo4IqUf2J
 
 [Reitz Union (free for departments)](https://www.union.ufl.edu/eventservices)
+
+For some workshops, such as the instructor training workshops, it might be good to book breakout rooms.
 
 ## Catering
 
@@ -98,6 +100,11 @@ Flora has been sending out ads to the UFII email list. Ask to proof her copy tho
 
 Be clear in the announcements that participants should bring their own computers, have admin access, and have installed the appropriate software before showing up on the first morning. (since some folks may click through to registration without checking out the workshop website)
 
+Some alternate advertising venues include:
+ - UF graduate student mailing lists: (examples?)
+ - UF postdoc listserv: http://postdoc.aa.ufl.edu/newsletter/listserv/
+ - For instructor training, we should consider e-mailing everybody who has taken a previous workshop and so might be interested in teaching their own
+
 ## Registration list
 
 Aletha and Flora can send two kinds of reports about the registered attendees. Ask for the one that includes emails. I've then been manually copying and pasting information from the report into a Registrants Google doc in the workshop's Google drive folder. Include the following columns, using Google searches to complete affiliation and department if needed:
@@ -135,9 +142,7 @@ This registrants list gets merged with the master list and forms the basis for o
 
 ## Tips during a workshop
 * setup - There is a cardboard box labeled "Data Carpentry" that is in a steel cabinet in one of the back offices at UFII. This has some stationary for us to use (nametags, post-its, index cards, markers). We can also use stationary from the room next door. (Be sure to let Flora know if you use the last of something - bring her the box so that she can order more.)
-* 
-
-
+* At the end, remind students of the UF Carpentries Club and our online communication venues (https://twitter.com/UFCarpentries/ and https://www.facebook.com/groups/322971701740318/).
 
 # Post-Workshop
 
