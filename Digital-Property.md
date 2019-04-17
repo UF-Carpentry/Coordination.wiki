@@ -38,11 +38,11 @@ There is also `ufcarpentry@gmail.com` which is the original contact email addres
 
 ## Twitter
 
-The twitter account is "@UFCarpentries" and is handled by Kristina Riemer. Access to the account through tweetdeck can be enabled remotely, but other forms of access will require the password from Kristina.
+The twitter account is "[@UFCarpentries](https://twitter.com/UFCarpentries/)" and is handled by Gaurav Vaidya. Access to the account through [Tweetdeck](https://tweetdeck.twitter.com/) can be enabled remotely, but other forms of access will require the password from Gaurav. Gaurav and Kristina Riemer know the Twitter password; additionally, Hao Ye is an admin on Tweetdeck and can give additional users access to tweet from our account.
 
-Currently the following people have access:
-Kristina Riemer
-Hao Ye
+## Facebook
+
+We have experimentally created a [Facebook group for UF Carpentries](https://www.facebook.com/groups/322971701740318/). Joe, Geraldine, Simona and Gaurav are currently admins of this group.
 
 ## Github
 
