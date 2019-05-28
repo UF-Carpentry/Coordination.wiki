@@ -13,3 +13,4 @@ If you end up at a dead link here, the content has probably been moved permanent
 * See the description of [travel awards page](https://www.uf-carpentries.org/awards/) for information on how we give back to our volunteer instructors.
 * See the [stats page](https://www.uf-carpentries.org/stats/) for information about our learners.
 * See the [governance page](https://www.uf-carpentries.org/governance/) and the [prior board page](https://www.uf-carpentries.org/prior_board/) for a listing of current and former board members.
+* See the [[curriculum-specific notes]] for information about teaching particular workshops.
