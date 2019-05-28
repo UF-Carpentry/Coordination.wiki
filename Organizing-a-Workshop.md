@@ -9,6 +9,7 @@
 - [ ] [waitlist and priority enrollment](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#waitlist-and-priority-registration)
 - [ ] [general announcement](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#advertise-on-ufii-and-other-places)
 - [ ] [participants list](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#registration-list)
+- [ ] [write down any curriculum-specific notes from the workshop](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#write-down-any-curriculum-specific-notes-from-the-workshop)
 - [ ] [pre-](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#pre-workshop-survey-reminder-email) and [post- surveys](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#post-workshop-survey-reminder-email)
 - [ ] [update participant data](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#update-our-participant-data)
 - [ ] [send participant data to Carpentries](https://github.com/UF-Carpentry/Coordination/wiki/Organizing-a-Workshop#send-participant-data-to-the-carpentries)
@@ -145,6 +146,10 @@ This registrants list gets merged with the master list and forms the basis for o
 * At the end, remind students of the UF Carpentries Club and our online communication venues (https://twitter.com/UFCarpentries/ and https://www.facebook.com/groups/322971701740318/).
 
 # Post-Workshop
+
+## Write down any curriculum-specific notes from the workshop
+
+We have a wiki page for [[curriculum-specific notes]]; please add any specific lessons you learned from your workshop to the appropriate section of that document, or create a repository to store your notes and link to it from that document. Please also add a link to your etherpad.
 
 ## Post workshop Survey reminder email
 
