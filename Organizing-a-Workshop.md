@@ -101,6 +101,13 @@ Flora has been sending out ads to the UFII email list. Ask to proof her copy tho
 
 Be clear in the announcements that participants should bring their own computers, have admin access, and have installed the appropriate software before showing up on the first morning. (since some folks may click through to registration without checking out the workshop website)
 
+We're currently [piloting a survey](https://github.com/UF-Carpentry/Coordination/issues/95) to reach out to people who won't be able to attend the workshop, in which we ask whether they would be able to attend if:
+ - The workshop was on a different day of the week
+ - The workshop was at a different time of the semester
+ - The workshop cost 10$ less
+ - The workshop cost 20$ less
+ - (Any other reason)
+
 Some alternate advertising venues include:
  - UF graduate student mailing lists: (examples?)
  - UF postdoc listserv: http://postdoc.aa.ufl.edu/newsletter/listserv/
