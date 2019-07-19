@@ -1,0 +1,5 @@
+Thank you for contributing to the UF Carpentry Club wiki! We use this wiki to document club procedures, record suggestions for anybody organizing Carpentries workshops at the University of Florida, and document lessons learned from workshops we have organized previously. 
+
+Anybody with a Github account is encouraged to improve the content here. Github provides instructions on [adding or editing wiki pages](https://help.github.com/en/articles/adding-or-editing-wiki-pages) and [adding links and images to wiki pages](https://help.github.com/en/articles/editing-wiki-content). Github records your username when you make changes.
+
+All contributions must meet the [UF Carpentry Club Code of Conduct](https://www.uf-carpentries.org/code-of-conduct/). In case of any complaints about content on this wiki, please [report it as an issue](https://github.com/UF-Carpentry/Coordination/issues/new) and we will correct it promptly.
