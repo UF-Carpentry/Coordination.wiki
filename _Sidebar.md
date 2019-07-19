@@ -1,5 +1,7 @@
 **[Wiki Home](https://github.com/UF-Carpentry/Coordination/wiki)**
 
+* [Contributing to this wiki](Contributing-to-this-wiki)
+
 **Operations**
 * [Organizing a Workshop](Organizing-a-Workshop)
 * [Creating Workshop Sites](Workshop-web-sites)
