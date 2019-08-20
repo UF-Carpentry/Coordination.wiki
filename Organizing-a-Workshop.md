@@ -108,10 +108,7 @@ We're currently [piloting a survey](https://github.com/UF-Carpentry/Coordination
  - The workshop cost 20$ less
  - (Any other reason)
 
-Some alternate advertising venues include:
- - UF graduate student mailing lists: (examples?)
- - UF postdoc listserv: http://postdoc.aa.ufl.edu/newsletter/listserv/
- - For instructor training, we should consider e-mailing everybody who has taken a previous workshop and so might be interested in teaching their own
+We've listed other advertising venues [on our Google Drive](https://docs.google.com/spreadsheets/d/1biGPuha3Xj_pZJG6BHRtYpOIxdGrnLlPkrAbFhwwS0Y/edit#gid=0) -- please do update this list if you find new things!
 
 ## Registration list
 
