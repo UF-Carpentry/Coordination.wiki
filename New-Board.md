@@ -1,4 +1,4 @@
-Welcome to the UF Carpentry Club Board! You have been chosen to help organize Carpentry meetings on the UF campus, build relationships with other related organization at UF, and to teach foundational coding and data science skills to researchers worldwide. Thank you so much for taking up this responsibility!
+Welcome to the UF Carpentry Club Board! Your role as a board member is to organize Carpentry workshops at UF, coordinate board meetings, build relationships with other related organization at UF, and to teach foundational coding and data science skills to researchers worldwide. Thank you so much for taking up this responsibility!
 
 Governance of the Club is organized by the [governance documents](https://www.uf-carpentries.org/governance/), in particular [the Club charter](https://www.uf-carpentries.org/charter/).
 
