@@ -12,5 +12,5 @@
 
 **Board positions**
 * [Secretary - Taking Minutes]((Secretary)-Taking-Board-Meeting-Minutes)
-* [Chair - responsibilities and guidelines]((Chair)-responsibilities-and-guidelines)
+* [Chair - responsibilities and guidelines](Chair-responsibilities-and-guidelines)
 * [Treasurer- tracking the Budget]((Treasurer)-Tracking-the-Budget)
