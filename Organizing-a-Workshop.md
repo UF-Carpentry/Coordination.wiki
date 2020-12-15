@@ -1,3 +1,5 @@
+### This material was created before the advent of the [Carpentries Handbook](http://docs.carpentries.org/). Do check the below procedures against the section on [Teaching and Hosting](https://docs.carpentries.org/topic_folders/hosts_instructors/index.html) to see if there are updates.
+
 ## Contents
 - [ ] [planning](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#pre-workshop-planning)
 - [ ] [room logistics](https://github.com/uf-carpentry/coordination/wiki/Organizing-a-Workshop#schedule-a-room)
