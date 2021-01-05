@@ -71,13 +71,11 @@ Be sure to edit the information in the fields for "title", "start" and "end" tim
 
 ## Waitlist and Priority Registration
 
-As decided by the Board on [2019, January 8](https://www.uf-carpentries.org/minutes/board-2019-01-08/), we are following this procedure for reserved seats for our fiscal sponsors:
-* No more than 50% of the seats at any workshop should be reserved seats.
-* 4 weeks before the workshop, we will ask all entities with reserved seats to submit names of potential participants. 3 weeks before the workshop, we handle wait list sign ups (i.e., leftover names from the most recent workshop), and 2 weeks before the workshop, we open all remaining seats for general sign up.
-* If the total number of participants exceeds the number of available reserved seats for the workshop, the number of participants will be reduced as follows:
-  1. Randomly select an entity _E_ from among the entities with the least number of prior selections.
-  2. Randomly choose a participant from _E_ to remove from the workshop.
-  3. Go to step 1 until the number of remaining participants equals the number of available reservations.
+As decided by the Board on [March 26, 2019](https://www.uf-carpentries.org/minutes/board-2019-03-26/), we are following this procedure for reserved seats for our fiscal sponsors (note that this updates the policy from [January 8, 2019](https://www.uf-carpentries.org/minutes/board-2019-01-08/)):
+1. Set up workshop registration, and set the registration cap at 1/2 capacity.
+1. Distribute registration link to sponsors 1 week ahead of time.
+1. After 1 week, set the registration cap at full capacity and send out general registration announcements.
+
 
 ### Waitlist
 
